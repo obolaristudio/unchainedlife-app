@@ -109,3 +109,9 @@ Obs.: o token do Instagram ficou inválido entre 21/11 e 23/11 (Maxwell reconect
 Views 234 · alcance 197 · salvos 3 (12,8/1k) · envios 0 · comentários 1 (só o nosso) · curtidas 4 · tempo médio 12,5 s de 84 s.
 Teste da abertura nova (revelação no 1º s, sem cartão parado): retenção subiu de ~7 s (resistência à insulina 7,1 · DMSO 7,7) para 12,5 s (+70%). Salvos/1k é o maior já registrado (Cobre 9,3). Mas o alcance continua preso na base (~200 contas) e 0 envios.
 Leitura: abertura ajudou a segurar; o freio agora é distribuição — volume de posts (3/dia da rotina + este com 3h35 do anterior) e ausência de "motivo para enviar" (cobre/reta tinham número-choque compartilhável).
+
+## Glúten e cérebro — 24 h (lido 28/11 22:35 UTC; postado 27/11 17:30 ET) · https://www.instagram.com/reel/DgQwZbKBvAc/
+Views 357 · alcance 297 · envios 3 (8,4/1k) · salvos 2 (5,6/1k) · curtidas 10 · comentários 1 (só o nosso) · tempo médio 13,3 s de 72 s.
+Comparação: intestino 5 causas 234 views / 12,5 s · DMSO 247 / 7,7 s · resistência à insulina 281 / 7,1 s · Cobre 4.504 / 17,8 s.
+Leitura: 2º vídeo seguido com abertura nova confirma a retenção recuperada (12,5 → 13,3 s, quase o dobro dos ~7 s). Melhor alcance dos últimos 5 vídeos (+52% vs intestino), mas ainda preso na base (~300 contas). Envios voltaram (3), ainda longe do Cobre.
+Padrão consolidado: abertura com revelação resolve retenção; distribuição continua travada — candidatos: volume de 3 Reels/dia da rotina, falta de número-choque compartilhável, ausência de rosto/vídeo próprio do Maxwell (Cobre tinha).
