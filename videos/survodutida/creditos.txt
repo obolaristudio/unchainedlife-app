@@ -1,0 +1,5 @@
+Clipes: Mixkit (licença Mixkit, uso livre) — IDs em scenes.json.
+Música: Mixkit 609 (licença Mixkit).
+SFX: brand/sfx (ElevenLabs) + brand/sfx-earshot.
+Voz: ElevenLabs "Maxwell Obolari" (eleven_v4).
+Fonte: Inter.

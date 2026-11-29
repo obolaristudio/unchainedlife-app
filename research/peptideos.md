@@ -46,3 +46,5 @@
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+| Setmelanotida (Imcivree) | aprovada 2020 (POMC/PCSK1/LEPR), 2022 (BBS) | sem registro encontrado (29/11/2026) | — | UE (EMA) 2021; Canadá 2023 | fda.gov; ema.europa.eu |
+| Survodutida | em estudo; pedido previsto 2027 | sem registro | — | sem aprovação em nenhum país | ajmc.com; acc.org |
