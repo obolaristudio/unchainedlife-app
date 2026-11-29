@@ -740,5 +740,31 @@
   "obs": "Rotina madrugada 28/11. Horário pelos insights (online_followers 24–25/11: pico 8h–16h PT = 11h–19h ET), 6 h entre os dois. Peptídeos inéditos, em alta nos virais (pele/flacidez).",
   "permalink": "https://www.instagram.com/reel/DgTb_zpuhQ0/",
   "publicado_em": "2026-11-28 18:30 ET"
+ },
+ {
+  "id": "2026-11-29-survodutida",
+  "peptideo": "Survodutida",
+  "video_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@05037812e83178af4c8c22acde894357cfebc4d3/reel_2026-11-29_survodutida.mp4",
+  "cover_url": "https://raw.githubusercontent.com/obolaristudio/unchainedlife-app/05037812e83178af4c8c22acde894357cfebc4d3/capa_2026-11-29_survodutida.jpg",
+  "caption": "A retatrutida ficou famosa. Mas ela tem uma \"prima\" que quase ninguém conhece. 🧬\n\nHoje na série \"um peptídeo por vídeo\": survodutida.\n\n🧪 O que é: um peptídeo criado em laboratório, numa parceria de uma empresa alemã (Boehringer Ingelheim) com uma dinamarquesa (Zealand Pharma).\n🗝️ Como age: funciona como uma chave mestra para 2 fechaduras.\n🔒 1. GLP-1, o mesmo caminho da semaglutida: avisa o cérebro que você já comeu.\n🔒 2. Glucagon, o \"gerente do estoque\" do fígado: manda o corpo usar a energia guardada. Por isso também é estudada para gordura no fígado.\n📊 Os estudos SYNCHRONIZE (NEJM, 2026): em adultos com obesidade, depois de 76 semanas (~1 ano e meio), a perda média de peso foi de cerca de 12–13% com survodutida, contra cerca de 5% com placebo.\n🔬 E o fígado: em outro estudo (Nature Medicine), a gordura do fígado também caiu.\nEm pessoas, o efeito mais comum foi enjoo e desconforto no estômago.\n🌎 Status: 🇺🇸 EUA: ainda não aprovada pela FDA; a fabricante planeja pedir a aprovação em 2027. 🇧🇷 Brasil: sem registro na Anvisa. Ainda em estudo no mundo todo.\n\nQual peptídeo você quer que eu explique no próximo? Comenta aqui 👇\n\n⚠️ Conteúdo educativo: não é recomendação médica nem sugestão de uso. Converse com o seu médico.\n\n#peptideos #ciencia #saude #figado #obolariacademy",
+  "publicar_apos": "2026-11-29 12:10",
+  "fuso": "America/New_York",
+  "status": "pendente",
+  "checagem_politicas": "OK (29/11)",
+  "formato": "chave mestra 2 fechaduras + gráfico de barras 13% × 5% + ESPERA",
+  "obs": "Rotina madrugada 29/11. Horário pelos insights (online_followers 26–27/11: pico 6h–17h PT = 9h–20h ET; máximo 14–16h PT). cover_url via raw.githubusercontent porque o jsDelivr recusou este arquivo (limite de 50 MB do pacote)."
+ },
+ {
+  "id": "2026-11-29-setmelanotida",
+  "peptideo": "Setmelanotida",
+  "video_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@05037812e83178af4c8c22acde894357cfebc4d3/reel_2026-11-29_setmelanotida.mp4",
+  "cover_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@05037812e83178af4c8c22acde894357cfebc4d3/capa_2026-11-29_setmelanotida.jpg",
+  "caption": "Tem gente que sente fome o tempo todo, e a causa está num único gene. 🧬\n\nHoje na série \"um peptídeo por vídeo\": setmelanotida.\n\n🧠 O interruptor: no cérebro existe um \"interruptor da saciedade\", o receptor MC4R. Pense numa fechadura: quando a chave certa entra, o cérebro recebe o recado \"chega, estou satisfeito\".\n🔓 O problema: em doenças genéticas raras (falta de POMC, falha no receptor de leptina, síndrome de Bardet-Biedl), essa chave não chega, e a fome não desliga.\n🔑 O peptídeo: a setmelanotida tem 8 aminoácidos, como um colar de 8 contas fechado em anel. Ela imita a chave que faltava.\n📊 Nos estudos: a fome caiu. Depois de cerca de 1 ano, 8 em cada 10 pessoas com falta de POMC perderam pelo menos 10% do peso (estudos de fase 3, Lancet Diabetes & Endocrinology, 2020).\n☀️ Curiosidade: a mesma família de fechaduras controla o bronzeado. Por isso, muita gente notou a pele mais escura. É parente do Melanotan.\n🌎 Status: 🇺🇸 EUA: a FDA aprovou em 2020, só para essas doenças genéticas raras. 🇧🇷 Brasil: não encontrei registro na Anvisa. (🇪🇺 Europa: aprovada em 2021.)\n\nOs estudos foram pequenos, porque essas doenças são raras.\n\nQual peptídeo você quer que eu explique no próximo? Comenta aqui 👇\n\n⚠️ Conteúdo educativo: não é recomendação médica nem sugestão de uso. Converse com o seu médico.\n\n#peptideos #genetica #ciencia #saude #obolariacademy",
+  "publicar_apos": "2026-11-29 18:10",
+  "fuso": "America/New_York",
+  "status": "pendente",
+  "checagem_politicas": "OK (29/11)",
+  "formato": "fechadura e chave + anel de 8 contas caindo + contador 8 em 10 + ESPERA",
+  "obs": "Rotina madrugada 29/11. 18:10 ET = pico de seguidores online (15h PT, 283) e 20:10 em Brasília. 6 h depois do primeiro."
  }
 ]
