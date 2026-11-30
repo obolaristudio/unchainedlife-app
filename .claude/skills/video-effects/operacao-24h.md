@@ -26,6 +26,11 @@ Objetivo: transformar o perfil numa máquina de crescer seguidores com conteúdo
 - **Envio é o que puxa alcance** (15–29 envios nos 3 melhores). Escolher ângulos que a pessoa manda para alguém: corpo humano, espaço, história curiosa.
 - Ritmo: no máximo 2 Reels/dia, ≥ 6 h entre eles.
 
+## Ajustes da revisão de 30/11/2026 (métricas 23–30/11)
+- **Ponte com nome famoso vence curiosidade solta.** Os 3 melhores abriram ligando o tema a algo que o público já conhece: "O Ozempic veio do veneno de um lagarto?" (2.740 views), "A retatrutida tem uma prima" (1.858), envelhecimento em ratos (FOXO4-DRI, 3.491 views, 65 envios). Curiosidades sem ponte (salmão, ovelhas, caracol, dentista, cabelo) ficaram em 200–280 views. Sempre que possível, abrir com a ponte: "primo do Ozempic", "o que a retatrutida não tem", "envelhecimento".
+- **Gancho com ano + cientistas + resultado visível continua forte** ("Em 2017, cientistas na Holanda…", "Em 1969, um cientista suíço…": 3.491 e 1.423 views, 30–37 s de tempo médio). Manter.
+- **Ritmo: 2 Reels/dia de verdade.** Em 25/11 e 27/11 saíram 3 Reels em ~9 h; os extras ficaram entre os piores (250–370 views) e dividiram a distribuição. Vídeo fora da rotina entra no lugar de um da fila, não a mais.
+
 ## Orçamento de créditos (avisar o Maxwell antes de acabar)
 - Higgsfield: ~6 créditos por clipe. **Reaproveitar a biblioteca de clipes** já gerados (pasta de clipes no ramo `media`) + imagens/vídeos CC0 antes de gerar novos; meta ≤ 5 clipes novos por dia. Alertar quando o saldo < 150.
 - ElevenLabs: narração com **1 versão** (`generations_count: 1`) nas rotinas para economizar; efeitos sonoros já estão em `brand/sfx/`. Se der erro de saldo, parar e avisar.

@@ -115,3 +115,28 @@ Views 357 · alcance 297 · envios 3 (8,4/1k) · salvos 2 (5,6/1k) · curtidas 1
 Comparação: intestino 5 causas 234 views / 12,5 s · DMSO 247 / 7,7 s · resistência à insulina 281 / 7,1 s · Cobre 4.504 / 17,8 s.
 Leitura: 2º vídeo seguido com abertura nova confirma a retenção recuperada (12,5 → 13,3 s, quase o dobro dos ~7 s). Melhor alcance dos últimos 5 vídeos (+52% vs intestino), mas ainda preso na base (~300 contas). Envios voltaram (3), ainda longe do Cobre.
 Padrão consolidado: abertura com revelação resolve retenção; distribuição continua travada — candidatos: volume de 3 Reels/dia da rotina, falta de número-choque compartilhável, ausência de rosto/vídeo próprio do Maxwell (Cobre tinha).
+
+## Revisão semanal 2026-11-30 (lida 11:40 UTC; janela 23/11–30/11) — rotina de comentários
+Fonte: INSTAGRAM_GET_USER_INSIGHTS (total 7 dias) + insights lifetime de cada post da semana (17 Reels).
+Conta: **583 seguidores** (eram 459 em 23/11, +124). Alcance 8.581 (+24%) · views 13.018 (+27%) · visitas ao perfil 84 · interações 1.017 · contas engajadas 544. (follows_and_unfollows não veio.)
+
+| Post | Views | Alcance | Tempo médio | Salvos | Envios |
+|---|---|---|---|---|---|
+| FOXO4-DRI, ratos que envelhecem (DgIfsFBmVli) | 3.491 | 2.886 | 37,6 s | 55 | 65 |
+| Exenatida, "Ozempic veio do lagarto?" (DgGkIqXlL3m) | 2.740 | 2.222 | 24,8 s | 12 | 15 |
+| Survodutida, "prima da retatrutida" (DgVXqDLPb17, ~18 h) | 1.858 | 1.516 | 25,7 s | 19 | 27 |
+| Ciclosporina, cientista suíço 1969 (DgL7bdTsvcy) | 1.423 | 1.205 | 30,1 s | 10 | 6 |
+| Glucagon (DgLEVbOR3YN) | 1.196 | 906 | 25,7 s | 13 | 12 |
+| Matrixyl (DgSy5JfheeA) | 1.097 | 983 | 16,2 s | 5 | 8 |
+| Demais 11 posts | 149–426 | 101–371 | 8,2–34,1 s | 0–7 | 0–7 |
+
+### Leitura
+1. Os 3 melhores ligam o tema a um nome famoso ou a envelhecimento (Ozempic, retatrutida, "rejuvenescer"). Curiosidades sem ponte (calcitonina/salmão 208 views e 8,2 s; octreotida, AHK-Cu, P11-4, ziconotida) ficaram em 200–280.
+2. FOXO4-DRI bateu o recorde de envios (65) e salvos (55): envio continua sendo o motor do alcance.
+3. Dois dias com 3 Reels (25/11 e 27/11); os extras ficaram entre os piores.
+
+### Ajustes aplicados (operacao-24h.md)
+- Abrir com ponte para nome famoso/envelhecimento sempre que possível.
+- Manter gancho "ano + cientistas + resultado visível".
+- 2 Reels/dia de verdade: vídeo extra substitui um da fila.
+
