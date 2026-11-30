@@ -33,6 +33,8 @@
 | 2026-11-28 | Snap-8 (acetil octapeptídeo-3) | https://www.instagram.com/reel/DgTb_zpuhQ0/ |
 | 2026-11-29 | Survodutida | https://www.instagram.com/reel/DgVXqDLPb17/ |
 | 2026-11-29 | Setmelanotida | https://www.instagram.com/reel/DgWAut3CBeW/ |
+| 2026-11-30 | Timalina (thymalin) | https://www.instagram.com/reel/DgX8XxyB1fa/ |
+| 2026-11-30 | Acetil tetrapeptídeo-3 (Capixyl) | https://www.instagram.com/reel/DgYlxR0ywy1/ |
 
 ## Notícia: política interina do HHS (EUA) — verificada em 07/11/2026
 - Publicada no Federal Register em 30/10/2026 (assinada 28/10, Sec. RFK Jr.). Enforcement discretion para farmácias 503A manipularem 6 peptídeos com receita: BPC-157, TB-500, Epitalon, Semax, KPV, MOTS-c. 10 condições (teste por lote, produto de ingrediente único, notificação de eventos adversos).
