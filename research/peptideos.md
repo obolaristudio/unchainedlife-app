@@ -49,3 +49,5 @@
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+| Timalina (thymalin) | não aprovada | não encontrei registro (30/11) | medicamento registrado (LS-000267, 26/02/2010, Ministério da Saúde da Rússia) | Europa (EMA): não aprovada | Kuznik et al. 2021 (Springer, Adv Gerontol) cita o registro; https://link.springer.com/content/pdf/10.1134/S2079057021040068.pdf |
+| Acetil tetrapeptídeo-3 (Capixyl) | ingrediente cosmético (FDA não aprova cosmético antes da venda) | regulado como cosmético | — | UE: ingrediente cosmético (CosIng) | J Cosmet Sci 2013;64(1) — 30 voluntários, 4 meses, anágenos +13% × −2% placebo |
