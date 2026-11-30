@@ -115,3 +115,29 @@ Views 357 · alcance 297 · envios 3 (8,4/1k) · salvos 2 (5,6/1k) · curtidas 1
 Comparação: intestino 5 causas 234 views / 12,5 s · DMSO 247 / 7,7 s · resistência à insulina 281 / 7,1 s · Cobre 4.504 / 17,8 s.
 Leitura: 2º vídeo seguido com abertura nova confirma a retenção recuperada (12,5 → 13,3 s, quase o dobro dos ~7 s). Melhor alcance dos últimos 5 vídeos (+52% vs intestino), mas ainda preso na base (~300 contas). Envios voltaram (3), ainda longe do Cobre.
 Padrão consolidado: abertura com revelação resolve retenção; distribuição continua travada — candidatos: volume de 3 Reels/dia da rotina, falta de número-choque compartilhável, ausência de rosto/vídeo próprio do Maxwell (Cobre tinha).
+
+## Revisão semanal 2026-11-30 (lida 12:40 UTC; janela 23/11–30/11) — rotina de comentários
+Fonte: INSTAGRAM_GET_USER_INSIGHTS (total 7 dias) + insights lifetime dos 17 Reels da semana (INSTAGRAM_GET_IG_USER_MEDIA com insights).
+Conta: **583 seguidores** (459 em 23/11, +124). Alcance 8.655 (+25%) · views 13.186 (+28%) · visitas ao perfil 84 · interações 1.024 (+46%) · contas engajadas 548 · envios 159 · salvos 149 · comentários 27.
+Novos seguidores por dia (follower_count): 26, 26, 26, 3, 4, 0, 0 — o ganho parou a partir de 27/11.
+
+| Post | Postado (UTC) | Views | Alcance | Salvos | Envios |
+|---|---|---|---|---|---|
+| FOXO4-DRI (DgIfsFBmVli) | 24/11 17:30 | 3.491 | 2.886 | 55 | 65 |
+| Exenatida "Ozempic veio do lagarto?" (DgGkIqXlL3m) | 23/11 23:34 | 2.740 | 2.222 | 12 | 15 |
+| Survodutida "prima da retatrutida" (DgVXqDLPb17) | 29/11 17:30 | 2.003 | 1.643 | 21 | 40 |
+| Ciclosporina (DgL7bdTsvcy) | 26/11 01:30 | 1.423 | 1.205 | 10 | 6 |
+| Glucagon (DgLEVbOR3YN) | 25/11 17:29 | 1.196 | 906 | 13 | 12 |
+| Matrixyl (DgSy5JfheeA) | 28/11 17:31 | 1.097 | 983 | 5 | 8 |
+| Demais 11 posts | — | 149–426 | 101–371 | 0–7 | 0–7 |
+
+### Leitura
+1. Os 3 melhores juntam **história concreta + nome que o público já conhece ou tema de envelhecimento**: "Em 2017, cientistas na Holanda… ratos que envelhecem", "O Ozempic veio do veneno de um lagarto?", "A retatrutida ficou famosa. Mas ela tem uma prima…". Envios voltaram (65 e 40).
+2. Peptídeos de estética/dente/cabelo (Snap-8, P11-4, AHK-Cu) e moléculas sem nome conhecido (calcitonina, octreotida, setmelanotida) ficaram em 200–430 views. "Você sabia?" (intestino 5 causas) de novo no fundo (250).
+3. Horário: o slot do meio-dia ET (~17:30 UTC) teve 4 dos 6 melhores; o slot da noite (~23:30 UTC) ficou quase todo em 270–430.
+4. Views subiram, mas seguidores novos zeraram em 29–30/11: o alcance não está virando seguidor.
+
+### Ajustes aplicados (operacao-24h.md)
+- Gancho: história concreta (ano/lugar) ancorada num nome famoso (Ozempic, retatrutida) ou em envelhecimento.
+- Estética/dente/cabelo: no máximo 1 Reel por semana; priorizar metabolismo e longevidade.
+- Tema mais forte do dia vai no slot do meio-dia ET; o da noite fica com o tema de nicho.

@@ -26,6 +26,11 @@ Objetivo: transformar o perfil numa máquina de crescer seguidores com conteúdo
 - **Envio é o que puxa alcance** (15–29 envios nos 3 melhores). Escolher ângulos que a pessoa manda para alguém: corpo humano, espaço, história curiosa.
 - Ritmo: no máximo 2 Reels/dia, ≥ 6 h entre eles.
 
+## Ajustes da revisão de 30/11/2026 (métricas 23–30/11)
+- **Gancho vencedor = história concreta + nome famoso ou envelhecimento**: FOXO4-DRI ("Em 2017, cientistas na Holanda…", 3.491 views, 65 envios), "O Ozempic veio do veneno de um lagarto?" (2.740), "A retatrutida tem uma prima…" (2.003, 40 envios). Sempre que possível, ligar o peptídeo do dia a um nome que o público já conhece.
+- **Estética/dente/cabelo (Snap-8, P11-4, AHK-Cu) e moléculas sem nome conhecido ficaram em 200–430 views**: no máximo 1 desses por semana; priorizar metabolismo e longevidade.
+- **Horário:** o slot do meio-dia ET (~12:10–12:30) rendeu bem mais que o da noite (~18:10 ET). Pôr o tema mais forte do dia no meio-dia.
+
 ## Orçamento de créditos (avisar o Maxwell antes de acabar)
 - Higgsfield: ~6 créditos por clipe. **Reaproveitar a biblioteca de clipes** já gerados (pasta de clipes no ramo `media`) + imagens/vídeos CC0 antes de gerar novos; meta ≤ 5 clipes novos por dia. Alertar quando o saldo < 150.
 - ElevenLabs: narração com **1 versão** (`generations_count: 1`) nas rotinas para economizar; efeitos sonoros já estão em `brand/sfx/`. Se der erro de saldo, parar e avisar.
