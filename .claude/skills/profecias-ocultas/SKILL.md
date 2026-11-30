@@ -89,8 +89,8 @@ Pergunta de escolha ("A ou B?") · "Qual dessas notícias você já tinha visto?
 A voz é a do Maxwell, mas **mais rápida, mais enérgica e com entusiasmo**, para prender a atenção (fala lenta = o público sai).
 - **Roteiro escrito para falar rápido:** frases curtas (5–12 palavras), uma ideia por frase, verbos fortes, perguntas diretas ("Sabe o que aconteceu?"), números concretos, nada de introdução. A cada 3–5 s, uma informação nova ou uma virada.
 - **Direção de voz no texto (tags do `eleven_v4`):** abrir com `[energetic]` ou `[excited]`; `[urgent]` nas revelações; `[intrigued]`/`[mysterious]` antes das viradas; `[serious]` só no versículo final. Pontos de exclamação nas frases de impacto, reticências só onde a pausa é proposital.
-- **Pós-processamento:** `silenceremove=stop_periods=-1:stop_duration=0.18:stop_threshold=-40dB` (corta respiros e pausas longas) + `atempo=1.15` (antes 1.07). Limite de 1.20 para não soar robótico. Conferir ouvindo o gancho antes de montar.
-- **Meta de ritmo:** cerca de 3,3–3,6 palavras por segundo no vídeo final (antes ≈ 2,8). Vídeos de 60–100 s.
+- **Pós-processamento:** `silenceremove=stop_periods=-1:stop_duration=0.25:stop_threshold=-40dB` (corta pausas longas) + `atempo=1.10` (ajustado pelo Maxwell em 30/11: 1.15 ficou rápido demais — quer **mais energia, não mais velocidade**). Silêncio: `stop_duration=0.25`. Conferir ouvindo o gancho antes de montar.
+- **Meta de ritmo:** cerca de 3,0–3,1 palavras por segundo no vídeo final (antes ≈ 2,8; 3,2 foi rápido demais). A energia vem das tags e das frases curtas, não da velocidade. Vídeos de 60–100 s.
 - **Exceção:** em réplica literal ("sem mudar nenhuma vírgula"), manter o texto exato e aplicar só as tags de energia e o pós-processamento.
 5. Cenas (créditos: usar **Buzzy AI** quando o Higgsfield estiver abaixo de 150 — liberado pelo Maxwell em 21/11/2026; plano ULTRA, 100% dos créditos em 21/11 — a conexão não mostra saldo, pedir print do menu da conta para acompanhar): Buzzy `create_project` uma vez → `generate_image` (`gpt-image-2.6-flare` ou `Nano Banana Pro`, 9:16) → `generate_video` (`Kling 3.0` 720p 5 s, ou `Seedance 2.5` 720p) a partir da imagem → `get_task` até concluir → baixar e `export_file` se precisar. Antes de gerar, `list_model` e copiar resolução/proporção/duração exatas. Higgsfield: `gpt_image_2_6` 9:16, cinematográfico escuro com vermelho → `kling3_0` 5 s em todas as cenas (≈6 créditos cada). Evitar pessoas sem camisa (filtro bloqueia).
 6. **Pessoas públicas:** usar fotos reais com licença livre do Wikimedia Commons (API `generator=search`, uma busca por vez — a API limita pedidos seguidos). Montar vertical 1080×1920: fundo desfocado + recorte 4:5 + crédito pequeno ("Foto: Autor, licença"). Nunca usar foto de agência/Google (risco de direitos autorais). Créditos também na legenda do post.
@@ -100,3 +100,10 @@ A voz é a do Maxwell, mas **mais rápida, mais enérgica e com entusiasmo**, pa
 
 ## CTA padrão
 Pergunta aberta que provoca ("Você aceitaria o chip?", "Você ainda deixa seus filhos assistirem?") + "compartilha com quem precisa acordar".
+
+
+## Formato teste: Reel de 7 s + "leia a legenda" (pedido do Maxwell, 30/11/2026)
+- Vídeo de 5–8 s em loop: 1 cena forte (IA animada ou foto real) + 1 frase-gancho grande na tela + seta/texto "LEIA A LEGENDA 👇". Sem narração longa (no máximo 1 frase com a voz dinâmica, ou só trilha/efeito).
+- O conteúdo vai na legenda: 1ª linha = gancho que completa a frase do vídeo (aparece antes do "mais"), depois 8–15 linhas curtas, versículo, pergunta e pedido de envio. Máx. 5 hashtags, uma #obolariteorias.
+- O loop tem que fechar: último quadro igual ao primeiro, para o replay parecer contínuo.
+- Medir por 2 semanas contra os vídeos longos: views, tempo médio, envios, seguidores ganhos por post. Registrar no historico.md com a tag [7s].
