@@ -835,5 +835,14 @@
     "legenda_arquivo": "videos/sono-avc/legenda.txt (ramo main)",
     "trigger": "trig_01YT4W9CqdHCqJ27yQdRzK9S",
     "obs": "agendado nesta sessão; rotina horária NÃO publica"
+  },
+  {
+    "id": "2026-12-01-sarcopenia",
+    "status": "agendado",
+    "publicar_apos": "2026-12-01 12:10",
+    "video_url": "https://res-prod.buzzy.now/file-service/d066809f-5879-4334-a51c-f67ce8a205c3.mp4",
+    "legenda_arquivo": "videos/sarcopenia/legenda.txt (ramo main)",
+    "trigger": "trig_01NgVtcHid1f2byJQ8vnjkR6",
+    "obs": "agendado nesta sessão; rotina horária NÃO publica"
   }
 ]
