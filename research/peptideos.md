@@ -43,9 +43,14 @@
 - Pauta: acompanhar o resultado da consulta (pós 13/11) e a revisão de fev/2027 → novos vídeos.
 
 
+## Na fila de publicação (rotina 01/12)
+- Vasopressina — 01/12 12:10 ET · Linaclotida — 01/12 18:10 ET (mover para "Já explicados" com o link depois de publicar)
+
 ## Status pelo mundo (preencher só com fonte primária confirmada)
 | Peptídeo | EUA (FDA) | Brasil (Anvisa) | Rússia | Outros | Fonte |
 |---|---|---|---|---|---|
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+| Vasopressina / desmopressina | vasopressina aprovada (Vasostrict, uso hospitalar); desmopressina aprovada (DDAVP) | desmopressina registrada (DDAVP, Ferring, MS 1.2876.0015) | — | — | FDA; bula Anvisa DDAVP |
+| Linaclotida | aprovada em 30/08/2012 (Linzess) | sem registro (parecer TRF2 1592/2025) | — | UE: Constella, 2012 (SII-C) | FDA; EMA; TRF2 |
