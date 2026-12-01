@@ -195,3 +195,15 @@ Missão, linha editorial, formatos, orçamento de créditos e divisão das taref
 - Para notícia/estudo: preferir vídeos reais de banco (Mixkit: assets.mixkit.co/videos/<id>/<id>-720.mp4, licença livre; Wikimedia Commons). Pexels/Pixabay pedem chave de API.
 - Clipes horizontais: painel central nítido (1080x1100, y=420) + mesmo clipe desfocado ao fundo; título em cima, legenda sincronizada embaixo. Modelo: videos/vrx-0075/ (scenes.py + gen.py).
 - Nunca usar clipe com seringa/frasco aplicando (Regra nº 1).
+
+## Regra do Maxwell (01/12): variar os efeitos sonoros a cada vídeo
+O Maxwell achou o "impacto" (impact_deep/punch/classic) e o som de "descoberta" (riser_tension + pop) repetitivos de um vídeo para o outro.
+- Nunca repetir o mesmo kit de SFX em dois vídeos seguidos. Anotar o kit usado em research/clipes-usados.md (coluna "SFX").
+- Fonte principal: banco do earshot (`earshot sfx list`, 252 sons; `earshot sfx render <id> -o x.wav`, `--seed N` gera uma variação nova do mesmo som).
+- Para cada vídeo, escolher 1 família diferente para cada função:
+  - Batida/impacto: rodar entre sub_drop/*, cut_hit/*, pro_impact/*, impact/metal|blast|swell, glitch/hit.
+  - Surpresa/congelamento: reverse_swell/*, downlifter/*, pro_sub_drop/*, glitch/stutter.
+  - "Descoberta"/virada positiva: logo_sting/*, pro_shimmer/*, shimmer/*, mallet/*, pluck/kalimba.
+  - Entrada de texto: swipe/*, swish/*, pro_zip/*, toggle/*, knock/*, pro_tap/* (não só pop.mp3).
+  - Transição de bloco: whoosh_big/* e whoosh_fast/* alternando o id.
+- Variar também a trilha (Mixkit 671, 564, 625, 188 e music.mp3 com offsets diferentes).
