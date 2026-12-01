@@ -1,6 +1,7 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Cagrilintida (análogo da amilina; pedido em comentário 01/12)
 - GHK-Cu
 - BPC-157
 - Retatrutida
