@@ -829,12 +829,14 @@
   },
   {
     "id": "2026-12-01-sono-avc",
-    "status": "agendado",
-    "publicar_apos": "2026-12-01 06:30",
+    "status": "publicado",
+    "publicar_apos": "2026-12-01 05:19",
     "video_url": "https://res-prod.buzzy.now/file-service/6b52b50d-f88f-4408-abc8-833113d3738e.mp4",
     "legenda_arquivo": "videos/sono-avc/legenda.txt (ramo main)",
-    "trigger": "trig_01YT4W9CqdHCqJ27yQdRzK9S",
-    "obs": "agendado nesta sessão; rotina horária NÃO publica"
+    "trigger": null,
+    "obs": "agendado nesta sessão; rotina horária NÃO publica",
+    "ig_media_id": "18121760558004327",
+    "permalink": "https://www.instagram.com/reel/DgZv8KSp44I/"
   },
   {
     "id": "2026-12-01-sarcopenia",
