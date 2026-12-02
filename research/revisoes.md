@@ -141,3 +141,12 @@ Novos seguidores por dia (follower_count): 26, 26, 26, 3, 4, 0, 0 — o ganho pa
 - Gancho: história concreta (ano/lugar) ancorada num nome famoso (Ozempic, retatrutida) ou em envelhecimento.
 - Estética/dente/cabelo: no máximo 1 Reel por semana; priorizar metabolismo e longevidade.
 - Tema mais forte do dia vai no slot do meio-dia ET; o da noite fica com o tema de nicho.
+
+## Sono e AVC — 24 h (lido 02/12 10:25 UTC; postado 01/12 05:19 ET) · https://www.instagram.com/reel/DgZv8KSp44I/
+Views 206 · alcance 167 · envios 0 · salvos 0 · curtidas 5 · comentários 1 (só o nosso) · **tempo médio 42,2 s de 86 s (49%) — RECORDE absoluto** (anterior: BPC 28,0 s; Cobre 17,8 s).
+Parcial sarcopenia (~17 h, postado 01/12 12:13 ET): views 177 · alcance 153 · envios 0 · salvos 1 · tempo médio 5,1 s de 67 s.
+Leitura:
+- Formato narrativo (história de pessoa + "o que aconteceu" + revelação) prende MUITO mais que lista/explicação: 42 s vs 5–13 s.
+- Alcance baixo por horário: 05:19 ET (pedido do Maxwell, antes das 6:30) = madrugada no Brasil (07:19 BRT? — 05:19 ET = 07:19 BRT) e fora do pico. Distribuição inicial pequena trava o resto.
+- Sarcopenia: gancho irônico "Não gosta de musculação?" + carimbos não seguraram (5 s). Abertura com academia/barra ≠ promessa clara.
+Decisão: priorizar formato HISTÓRIA (caso ilustrativo com idade/detalhe concreto) nos próximos; postar só em 12:10/20:10 ET; repostar/reaproveitar o vídeo do sono em horário de pico (ex.: Stories + Reel remix) pode valer teste.
