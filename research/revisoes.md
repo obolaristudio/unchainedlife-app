@@ -150,3 +150,9 @@ Leitura:
 - Alcance baixo por horário: 05:19 ET (pedido do Maxwell, antes das 6:30) = madrugada no Brasil (07:19 BRT? — 05:19 ET = 07:19 BRT) e fora do pico. Distribuição inicial pequena trava o resto.
 - Sarcopenia: gancho irônico "Não gosta de musculação?" + carimbos não seguraram (5 s). Abertura com academia/barra ≠ promessa clara.
 Decisão: priorizar formato HISTÓRIA (caso ilustrativo com idade/detalhe concreto) nos próximos; postar só em 12:10/20:10 ET; repostar/reaproveitar o vídeo do sono em horário de pico (ex.: Stories + Reel remix) pode valer teste.
+
+## Sarcopenia — 24 h (lido 02/12 17:21 UTC; postado 01/12 12:13 ET) · https://www.instagram.com/reel/DgafOo0yqj9/
+Views 179 · alcance 155 · envios 0 · salvos 1 · curtidas 4 · comentários 1 (só o nosso) · tempo médio 5,1 s de 67 s (8%).
+Pior retenção da série recente, mesmo em horário de pico (12:13 ET). Comparação mesmo período: sono e AVC 42,2 s (história), glúten 13,3 s, intestino 12,5 s.
+Leitura: o gancho irônico pede ao espectador que se identifique como "quem não gosta de musculação" (público estreito) e abre com cena genérica de academia; quem treina sai, quem não treina não se reconhece. Formato "lista de consequências" ≠ história.
+Conclusão das últimas 48 h: formato HISTÓRIA (pessoa + acontecimento + revelação) = 3–8× mais retenção que lista/ironia. Mesmo assim, alcance continua ~150–350 contas → distribuição travada por volume de posts da rotina (3/dia) e ausência de envios.
