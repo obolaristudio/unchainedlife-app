@@ -50,3 +50,7 @@
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+
+## 2026-12-02 (rotina da madrugada)
+- Zenagamtida (ex-amicretina, Novo Nordisk): agonista único de GLP-1 + amilina. Fase 1b/2a SC (Lancet 2025): -24,3% (60 mg, 36 sem) vs -1,1% placebo. Fase 2 em DM2 (ADA 2026): até -14,6% vs -2,1%. Efeito adverso mais comum: náusea/vômito. Fase 3 em DM2 a partir do 2º semestre de 2026. EUA/Brasil/mundo: sem aprovação (em estudo).
+- Apelina: descoberta em 1998 no Japão (Tatemoto, ligante do receptor órfão APJ, extrato de estômago bovino). Nature Medicine 2018 (Vinel/Inserm): produzida pelo músculo em contração, cai com a idade; em camundongos velhos melhorou força e função. Sem remédio aprovado em nenhum país.

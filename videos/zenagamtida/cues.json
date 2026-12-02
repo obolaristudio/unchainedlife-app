@@ -1,0 +1,122 @@
+[
+{
+"t": 0.0,
+"arquivo": "brand/sfx-earshot/impact_classic.wav",
+"vol": 0.55
+},
+{
+"t": 3.1,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 5.95,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 12.3,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 17.05,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 23.2,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 31.1,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 36.3,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 46.8,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 53.8,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 63.3,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 67.9,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 75.75,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 81.1,
+"arquivo": "brand/sfx-earshot/whoosh_big_cape.wav",
+"vol": 0.22
+},
+{
+"t": 33.6,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 34.3,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 39.8,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 51.7,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 58.4,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 60.2,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 69.2,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 75.8,
+"arquivo": "brand/sfx/pop.mp3",
+"vol": 0.35
+},
+{
+"t": 31.1,
+"arquivo": "brand/sfx-earshot/impact_classic.wav",
+"vol": 0.5
+},
+{
+"t": 29.344,
+"arquivo": "brand/sfx-earshot/riser_rush.wav",
+"vol": 0.3
+}
+]
