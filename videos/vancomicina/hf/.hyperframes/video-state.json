@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "historyId": "55ec99f2-a725-4fc1-bda4-88f1b32ec8c6",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/Bric.woff2": {
+      "hash": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
+      "content": "/root/.cache/hyperframes/history/55ec99f2-a725-4fc1-bda4-88f1b32ec8c6/blobs/a9/a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c"
+    },
+    "index.html": {
+      "hash": "e59b84470d0bd0e73056565cada6b84f42254da95f294508651dd369e20c0a01",
+      "content": "/root/.cache/hyperframes/history/55ec99f2-a725-4fc1-bda4-88f1b32ec8c6/blobs/e5/e59b84470d0bd0e73056565cada6b84f42254da95f294508651dd369e20c0a01"
+    },
+    "assets/bg.mp4": {
+      "hash": "5cae953ffb4ef19da169781fcaa91127919149150ed4bdd0101d6692c2f941ed",
+      "content": "/root/.cache/hyperframes/history/55ec99f2-a725-4fc1-bda4-88f1b32ec8c6/blobs/5c/5cae953ffb4ef19da169781fcaa91127919149150ed4bdd0101d6692c2f941ed"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "196eedc5-428c-4f3e-b367-fa23ce77a900",
+      "completedAt": 1796286156268,
+      "output": "/home/user/unchainedlife-app/videos/vancomicina/ov.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

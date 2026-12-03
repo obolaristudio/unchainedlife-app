@@ -1,3 +1,17 @@
 __pycache__/
 graphify-out/cache/
 graphify-out/cost.json
+
+# Intermediários de render dos Reels (regeneráveis com videos/_hist_lib.py)
+videos/stock/
+videos/*/sc_*.mp4
+videos/*/ov.mp4
+videos/*/mix.wav
+videos/*/voz.wav
+videos/*/voz_raw.mp3
+videos/*/list.txt
+videos/*/meta.json
+videos/*/render.log
+videos/*/capa_bg.jpg
+videos/*/hf/assets/bg.mp4
+videos/*/__pycache__/

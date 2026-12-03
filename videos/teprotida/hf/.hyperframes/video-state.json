@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "historyId": "e8f07689-42dd-46b8-98a5-01844a91f925",
+  "currentRevision": "14659906-90cb-4538-97cf-98702944e624",
+  "pendingChanges": false,
+  "files": {
+    "assets/Bric.woff2": {
+      "hash": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
+      "content": "/root/.cache/hyperframes/history/e8f07689-42dd-46b8-98a5-01844a91f925/blobs/a9/a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c"
+    },
+    "index.html": {
+      "hash": "2c7dee06c346410dda19c4fb03676294c07fd347d7dd4f2ae51f49d9549646ed",
+      "content": "/root/.cache/hyperframes/history/e8f07689-42dd-46b8-98a5-01844a91f925/blobs/2c/2c7dee06c346410dda19c4fb03676294c07fd347d7dd4f2ae51f49d9549646ed"
+    },
+    "assets/bg.mp4": {
+      "hash": "7f6a8b251d8be0a14fae907b1074dfce4cf428816c62d946d2dc50aaa1ce9c91",
+      "content": "/root/.cache/hyperframes/history/e8f07689-42dd-46b8-98a5-01844a91f925/blobs/7f/7f6a8b251d8be0a14fae907b1074dfce4cf428816c62d946d2dc50aaa1ce9c91"
+    }
+  },
+  "revisions": {
+    "14659906-90cb-4538-97cf-98702944e624": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796285118010,
+      "endedAt": 1796285118012,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/e8f07689-42dd-46b8-98a5-01844a91f925/blobs/a8/a823fd73de93ff48b244627ddd5a7182a22b789ca2bf8d4743097d8fe2dc1620",
+          "after": "/root/.cache/hyperframes/history/e8f07689-42dd-46b8-98a5-01844a91f925/blobs/2c/2c7dee06c346410dda19c4fb03676294c07fd347d7dd4f2ae51f49d9549646ed"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "989da848-f03c-4af2-8e31-089d954d9d08",
+      "completedAt": 1796285573331,
+      "output": "/home/user/unchainedlife-app/videos/teprotida/ov.mp4",
+      "status": "completed",
+      "revision": "14659906-90cb-4538-97cf-98702944e624"
+    },
+    "retainedRevisions": [
+      "14659906-90cb-4538-97cf-98702944e624"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
