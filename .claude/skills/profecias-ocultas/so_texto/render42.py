@@ -45,6 +45,13 @@ SC = [
       help='Precisa de ajuda? CVV 188 · Alcoólicos Anônimos · CAPS AD (SUS)'),
  dict(t0=59.2, t1=62.0, kind='outro'),
 ]
+VOZ = 'voz' in sys.argv
+if VOZ:  # tempos das cenas = inicio de cada frase na narracao (tempos.json gerado por build42.py)
+    TJ = json.load(open(f'{D}/tempos.json'))
+    for k, sc in enumerate(SC):
+        sc['t0'], sc['t1'], sc['sp'] = TJ['t0'][k], TJ['t1'][k], TJ['sp'][k]
+    SC[0]['instant'] = True
+    SC[17]['stamp'] = TJ['stamp']
 END = SC[-1]['t1']
 
 def ease_out(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
@@ -152,8 +159,12 @@ def draw_card(fr, k, tl, dur, cy=1330):
     if A <= 0: return
     s = 0.9 + 0.1 * ease_back(tl / 0.24)
     c = card.copy()
+    sp = SC[k].get('sp'); tot = sum(spr.width for spr, _, _ in words); acc = 0
     for i, (spr, x, y) in enumerate(words):
-        wt = (tl - 0.08 - i * 0.055) / 0.14
+        if sp and not SC[k].get('instant'):
+            wt = (tl - 0.02 - acc / tot * sp * 0.92) / 0.12; acc += spr.width
+        else:
+            wt = (tl - 0.08 - i * 0.055) / 0.14
         if wt <= 0: continue
         wa = ease_out(wt); spr2 = spr
         if wa < 1:
@@ -264,7 +275,7 @@ def draw_receipt(fr, tl, dur):
             im.putalpha(Image.fromarray((np.array(im.getchannel('A'), np.float32) * a_out).astype(np.uint8)))
     fr.alpha_composite(sh, (int(540 - sh.width / 2), int(y0 - 50 + 12)))
     fr.alpha_composite(p, (int(540 - RW / 2), int(y0)))
-    ts = tl - 2.2
+    ts = tl - SC[17].get('stamp', 2.2)
     if ts > 0:
         g = ease_out(ts / 0.18); sc = 1.5 - 0.5 * g
         im = st.resize((int(st.width * sc), int(st.height * sc)), Image.BILINEAR)
@@ -309,7 +320,7 @@ def overlays(fr, k, t):
     sc = SC[k]; tl = t - sc['t0']; dur = sc['t1'] - sc['t0']
     kind = sc.get('kind')
     if kind == 'chart':
-        draw_chart(fr, tl, dur); draw_card(fr, k, tl - 2.3, dur - 2.3, cy=1440)
+        draw_chart(fr, tl, dur); dl = 0.1 if VOZ else 2.3; draw_card(fr, k, tl - dl, dur - dl, cy=1440)
     elif kind == 'receipt': draw_receipt(fr, tl, dur)
     elif kind == 'outro': draw_outro(fr, tl, dur)
     else: draw_card(fr, k, tl, dur, cy=1250 if kind == 'verse' else 1330)
@@ -341,7 +352,7 @@ def frame(t):
 
 if __name__ == '__main__':
     os.makedirs(f'{D}/chk', exist_ok=True)
-    if len(sys.argv) > 1 and sys.argv[1] == 'test':
-        render(None, [float(x) for x in sys.argv[2:]])
+    if 'test' in sys.argv:
+        render(None, [float(x) for x in sys.argv if x.replace('.', '').isdigit()])
     else:
-        render(f'{D}/base.mp4')
+        render(f'{D}/base_voz.mp4' if VOZ else f'{D}/base.mp4')
