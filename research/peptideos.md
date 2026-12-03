@@ -34,6 +34,8 @@
 | 2026-11-29 | Survodutida | https://www.instagram.com/reel/DgVXqDLPb17/ |
 | 2026-11-29 | Setmelanotida | https://www.instagram.com/reel/DgWAut3CBeW/ |
 | 2026-12-01 | Vasopressina | https://www.instagram.com/reel/Dga83-YNLPM/ |
+| 2026-12-03 | Teprotida (jararaca → captopril) | na fila (12:10 ET) |
+| 2026-12-03 | Vancomicina | na fila (20:10 ET) |
 
 ## Notícia: política interina do HHS (EUA) — verificada em 07/11/2026
 - Publicada no Federal Register em 30/10/2026 (assinada 28/10, Sec. RFK Jr.). Enforcement discretion para farmácias 503A manipularem 6 peptídeos com receita: BPC-157, TB-500, Epitalon, Semax, KPV, MOTS-c. 10 condições (teste por lote, produto de ingrediente único, notificação de eventos adversos).
@@ -50,3 +52,5 @@
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+| Captopril (derivado da teprotida) | aprovado (1981) | registrado; na Rename/SUS | — | — | FDA (aprovação 06/04/1981); Rename |
+| Vancomicina | aprovada (1958) | registrada; na Rename/SUS | — | Lista de Essenciais da OMS | Levine, Clin Infect Dis 2006; OMS EML; Rename |
