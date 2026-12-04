@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "hypit": {
+      "commit": "c9e204415253734f522aac392c40fc944ffd2812",
+      "computedHash": "fd52c33d4888f3252c3f594abb84333ab81c8856d3a9f80ddbe804604daf62ea",
+      "skillPath": "skills/hypit/SKILL.md",
+      "source": "hypit-ai/hypit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
