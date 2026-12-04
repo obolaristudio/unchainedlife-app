@@ -1,0 +1,27 @@
+A computação quântica vai destruir a segurança da internet? 🔒⚛️
+
+Nesta semana (2/dez), a NSA, a Agência de Segurança Nacional dos EUA, mandou acelerar "imediatamente" a troca dos cadeados digitais por versões à prova de computador quântico. O motivo: descobertas recentes feitas com IA sobre criptografia, que ainda não foram divulgadas.
+
+🧊 O computador por dentro
+O "lustre dourado" é uma geladeira gigante. Lá embaixo fica o chip, a cerca de −273 °C, mais frio que o espaço. No chip ficam os qubits, que valem 0, 1 ou uma mistura dos dois (superposição), e podem ser ligados entre si (emaranhamento).
+
+🎧 O truque
+Igual ao fone com cancelamento de ruído: as ondas das respostas erradas se apagam e a certa fica mais forte. Isso é a interferência.
+
+🔐 Por que isso ameaça os cadeados
+O RSA (bancos, sites) e as curvas elípticas (bitcoin) usam contas fáceis de fazer e quase impossíveis de desfazer. Em 1994, Peter Shor mostrou que um computador quântico desfaz as duas.
+
+⚠️ Vale saber
+• Hoje ninguém consegue: a melhor estimativa pede menos de 1 milhão de qubits (Gidney, Google, 2025), e o chip do Google tem 105.
+• Segundo os órgãos dos EUA, as descobertas de IA não são uma ameaça imediata e generalizada.
+• O bitcoin chegou a cair mais de 10% em poucos dias depois do alerta.
+• A solução já existe: criptografia pós-quântica (padrões do NIST, como o ML-KEM).
+
+💬 Quer saber o que a IA achou? Comenta aqui 👇
+📲 Manda pra quem tem bitcoin e não entendeu o susto dessa semana.
+
+Fontes: NSA, comunicado de 2/12/2026 · Shor, arXiv quant-ph/9508027 (1994) · Gidney, arXiv 2505.15917 (2025).
+
+Conteúdo educativo: não é recomendação de investimento.
+
+#computacaoquantica #bitcoin #ciberseguranca #inteligenciaartificial #obolariacademy
