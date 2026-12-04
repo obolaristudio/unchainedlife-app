@@ -129,7 +129,7 @@ g('bars',127.6,6.5,'<div class="bars"><div class="row"><div class="lab">precisa<
   'tl.fromTo("#br1",{scaleX:0},{scaleX:1,duration:0.9,ease:"power2.out"},127.9);tl.fromTo("#br2",{scaleX:0},{scaleX:1,duration:0.4},132.1);')
 g('dia',137.75,1.0,'<div class="stamp o"><span>UM DIA</span></div>')
 g('m10',141.9,2.0,'<div class="big red">−10%</div>')
-g('pq',146.6,3.0,'<div class="label"><span>CRIPTOGRAFIA PÓS-QUÂNTICA</span></div>')
+g('pq',146.6,3.0,'<div class="label sm"><span>CRIPTOGRAFIA<br>PÓS-QUÂNTICA</span></div>')
 g('chk2',149.7,0.9,'<div class="check">✓</div>')
 g('cta',156.5,T-156.5,'<div class="cta"><span>Comenta aqui 👇</span></div><div class="handle">@obolari_academy</div>',
   'tl.to("#cta .cta span",{scale:1.06,duration:0.45,yoyo:true,repeat:5,ease:"sine.inOut"},157.0);')
@@ -162,7 +162,8 @@ CSS = '''
 .badge{position:absolute;bottom:60px;background:rgba(14,14,14,.88);border:3px solid #CBEF4B;font-family:"Inter";font-weight:700;font-size:34px;padding:14px 26px;border-radius:16px}.badge b{color:#CBEF4B}
 .stamp span{display:inline-block;border:9px solid #E53935;color:#E53935;background:rgba(14,14,14,.85);font-weight:800;font-size:92px;letter-spacing:2px;padding:8px 34px;border-radius:18px;transform:rotate(-6deg)}
 .stamp.o span{border-color:#FF8A3D;color:#FF8A3D;font-size:72px}
-.label span{display:inline-block;background:#CBEF4B;color:#141414;font-family:"Mono";font-weight:800;font-size:58px;letter-spacing:6px;padding:16px 34px;border:4px solid #141414;border-radius:14px;box-shadow:10px 10px 0 #141414,0 0 50px rgba(203,239,75,.5)}
+.label.sm span{font-size:50px;line-height:1.2;text-align:center}
+.label span{white-space:nowrap;display:inline-block;background:#CBEF4B;color:#141414;font-family:"Mono";font-weight:800;font-size:58px;letter-spacing:6px;padding:16px 34px;border:4px solid #141414;border-radius:14px;box-shadow:10px 10px 0 #141414,0 0 50px rgba(203,239,75,.5)}
 .big{font-weight:800;font-size:210px;letter-spacing:-6px;color:#CBEF4B;text-shadow:0 6px 40px rgba(0,0,0,.9);line-height:1}
 .big small{font-size:80px;letter-spacing:-1px}.big.blue{color:#3D7BFF}.big.red{color:#E53935}
 .sub{font-family:"Inter";font-weight:700;font-size:44px;background:rgba(14,14,14,.8);padding:8px 22px;border-radius:12px}

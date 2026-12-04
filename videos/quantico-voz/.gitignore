@@ -11,3 +11,5 @@ assets/
 work-*/
 .*hf-transaction*/
 hf/.hyperframes/
+reel-raw*.mp4
+render*.log
