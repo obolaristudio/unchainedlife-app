@@ -1,0 +1,10 @@
+stock/
+sc_*.mp4
+list.txt
+render.log
+reel-raw.mp4
+hf/assets/bg.mp4
+hf/assets/*.mp3
+hf/assets/*.wav
+hf/assets/fonts/
+assets/
