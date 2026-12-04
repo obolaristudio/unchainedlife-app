@@ -36,6 +36,8 @@
 | 2026-12-01 | Vasopressina | https://www.instagram.com/reel/Dga83-YNLPM/ |
 | 2026-12-03 | Teprotida (jararaca → captopril) | https://www.instagram.com/reel/Dgfq1QsS8LT/ |
 | 2026-12-03 | Vancomicina | https://www.instagram.com/reel/DgghswTC7Cq/ |
+| 2026-12-04 | Leptina (na fila, 12:10 ET) | — |
+| 2026-12-04 | Peptídeos de colágeno (na fila, 20:10 ET) | — |
 
 ## Notícia: política interina do HHS (EUA) — verificada em 07/11/2026
 - Publicada no Federal Register em 30/10/2026 (assinada 28/10, Sec. RFK Jr.). Enforcement discretion para farmácias 503A manipularem 6 peptídeos com receita: BPC-157, TB-500, Epitalon, Semax, KPV, MOTS-c. 10 condições (teste por lote, produto de ingrediente único, notificação de eventos adversos).
@@ -52,3 +54,4 @@
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+| Metreleptina (leptina) | aprovada 2014 (lipodistrofia generalizada, Myalept) | registro ativo (Myalept, aprovado 02/06/2024, segundo parecer TRF2 0128/2025; reg. 1.0058.0123) | — | EMA 2018 (Myalepta) | NIDDK/FDA 2014; EMA EPAR; bula Anvisa |
