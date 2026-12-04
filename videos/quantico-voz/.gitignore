@@ -8,3 +8,6 @@ hf/assets/*.mp3
 hf/assets/*.wav
 hf/assets/fonts/
 assets/
+work-*/
+.*hf-transaction*/
+hf/.hyperframes/
