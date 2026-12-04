@@ -1,0 +1,11 @@
+references/*.mp4
+stock/
+sc_*.mp4
+list.txt
+render*.log
+reel*.mp4
+work-*/
+.*hf-transaction*/
+hf/.hyperframes/
+hf/assets/
+assets/
