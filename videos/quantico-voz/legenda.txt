@@ -20,6 +20,8 @@ O RSA (bancos, sites) e as curvas elípticas (bitcoin) usam contas fáceis de fa
 💬 Quer saber o que a IA achou? Comenta aqui 👇
 📲 Manda pra quem tem bitcoin e não entendeu o susto dessa semana.
 
+🎬 Inspirado em @girogeral.ia
+
 Fontes: NSA, comunicado de 2/12/2026 · Shor, arXiv quant-ph/9508027 (1994) · Gidney, arXiv 2505.15917 (2025).
 
 Conteúdo educativo: não é recomendação de investimento.
