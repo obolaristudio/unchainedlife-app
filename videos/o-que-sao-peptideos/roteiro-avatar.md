@@ -6,9 +6,9 @@ Você já ouviu falar de peptídeo… e ficou com cara de "que diabo é isso?".
 Relaxa. Em um minuto você vai entender. E vai descobrir que tem peptídeo em você agora mesmo.
 
 [O QUE É — tom de explicação, mãos sobre a mesa]
-Imagina um colar de contas. Cada conta é um aminoácido, o tijolinho das proteínas.
-Quando o colar é enorme, com centenas de contas, a gente chama de proteína.
-Quando é um colar curtinho, de duas até umas cinquenta contas… isso é um peptídeo.
+Imagina uma correntinha. Cada elo dessa corrente é um aminoácido, o tijolinho que o corpo usa para construir tudo.
+Quando a corrente é enorme, com centenas de elos, a gente chama de proteína.
+Quando é uma correntinha curta, de dois até uns cinquenta elos… isso é um peptídeo.
 
 [A SURPRESA — leve pausa antes]
 E o seu corpo fabrica peptídeos o tempo todo.
@@ -26,10 +26,10 @@ Alguns já viraram remédio aprovado, como as famosas canetas para diabetes e ob
 Outros ainda estão em estudo em laboratório, e muita coisa que você vê na internet ainda não foi comprovada em pessoas.
 
 [FECHAMENTO — inclinando levemente para a frente]
-Então, resumindo: peptídeo é um colar curtinho de aminoácidos que funciona como mensageiro do corpo.
+Então, resumindo: peptídeo é uma correntinha curta de aminoácidos que funciona como mensageiro do corpo.
 Aqui na Obolari Academy eu explico um por um, sempre com o que a ciência já sabe e o que ainda falta saber.
 Comenta "GUIA" que eu te mando o guia gratuito. E me segue para não perder o próximo.
 
 ---
-Texto de tela sugerido (pós-produção, se quiser): "colar de contas = aminoácidos" · "2 a 50 contas = peptídeo" · "insulina · ocitocina · colágeno" · "chave e fechadura" · "comenta GUIA".
+Texto de tela sugerido (pós-produção, se quiser): "cada elo = 1 aminoácido" · "2 a 50 elos = peptídeo" · "insulina · ocitocina · colágeno" · "chave e fechadura" · "comenta GUIA".
 Regras conferidas: sem dose, sem compra, sem promessa, sem seringa/frasco; status regulatório em tom neutro, uma vez.
