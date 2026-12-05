@@ -48,6 +48,12 @@
 - Pauta: acompanhar o resultado da consulta (pós 13/11) e a revisão de fev/2027 → novos vídeos.
 
 
+## Agendados (rotina da madrugada 05/12/2026)
+| Data | Peptídeo | Slot (America/New_York) | Fonte principal |
+|---|---|---|---|
+| 2026-12-05 | GIP (polipeptídeo inibidor gástrico / insulinotrópico dependente de glicose) | 12:10 | StatPearls (42 aa, Brown & Pederson); FDA Mounjaro 2022; Anvisa diabetes + obesidade 2025; Amgen MARITIME (antagonista de GIP, em fase 3) |
+| 2026-12-05 | Grelina | 18:40 | Kojima et al., Nature 402:656-660 (1999); Ono/Helsinn — Adlumiz (anamorelina) aprovada no Japão (dez/2020, anúncio jan/2021); FDA e Anvisa sem registro |
+
 ## Status pelo mundo (preencher só com fonte primária confirmada)
 | Peptídeo | EUA (FDA) | Brasil (Anvisa) | Rússia | Outros | Fonte |
 |---|---|---|---|---|---|
