@@ -1,6 +1,7 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Cagrilintida (pedida nos comentários em 01/12, comentário 17912145162326979 no Reel DgVXqDLPb17; a resposta pública já prometeu o vídeo)
 - GHK-Cu
 - BPC-157
 - Retatrutida
