@@ -177,3 +177,24 @@ Leitura:
 - Quem passou do início ficou: 16,5 s em média, o melhor dos últimos 3 vídeos com o Maxwell. Comentários (3) e curtidas por view (77/mil) foram bons para o tamanho.
 - Nome pouco conhecido (tesamorelina), na mesma linha de calcitonina e octreotida, que ficaram em 200–430.
 Mudar: rosto real em vez de avatar nos próximos testes; gancho concreto (número ou fato que o público reconhece) no 1º segundo; nunca 2 Reels com menos de 4 h entre eles.
+
+## Retatrutida — 24 h (lido 06/12 22:56 UTC; postado 05/12 17:49 ET) · https://www.instagram.com/reel/DglY6D8sr3R/
+Selfie do Maxwell 1,15x, 84 s, hologramas + "Comenta GUIA". Gancho "1 peptídeo, 3 hormônios".
+Views 98 · alcance 76 · curtidas 9 · comentários 7 (3 de seguidores + 4 nossos) · salvos 1 · envios 0 · tempo médio 14,3 s de 84 s (17%) · pulam nos 3 primeiros s: 48,7%.
+
+### Canibalização — os 3 Reels de 05/12 (lidos agora)
+| Reel | Hora (ET) | Intervalo do anterior | Views | Alcance | Tempo médio | Pulam 3 s |
+|---|---|---|---|---|---|---|
+| O que é um peptídeo? (rosto real) | 14:13 | — | 318 | 258 | 10,1 s | 42,8% |
+| Tesamorelina (avatar) | 16:40 | 2h27 | 105 | 79 | 16,7 s | 67,5% |
+| Retatrutida (rosto real) | 17:49 | 1h09 | 98 | 76 | 14,3 s | 48,7% |
+**Houve canibalização.** O 1º Reel do dia teve 3× o alcance dos dois seguintes. Na Retatrutida o gancho segurou quase igual ao 1º (49% contra 43% saindo) e o tema tem nome conhecido (a "prima da retatrutida", Survodutida, fez 2.003 views em 29/11), mas o alcance ficou igual ao da Tesamorelina. Ou seja, o freio não foi o gancho, foi a distribuição dividida. Somados, os 3 deram 521 views, o mesmo volume de 1 a 2 posts normais.
+
+### Comentários
+- "Onde encontro isso?" (humbertocarloslima, 06/12 11:40): já respondido às 12:30 sem falar de compra ("ainda está em estudo… conversar com o seu médico"). Regra nº 1 respeitada; nada a fazer.
+- luisbenitezvillagra (espanhol): "50 kilos menos en 10 meses con tirzepatida" + "uso con acompañamiento médico". Respondido 2× reforçando acompanhamento médico, sem endossar resultado. OK.
+- Melhor taxa de conversa do dia: 3 comentários de seguidores para 76 contas.
+
+### Mudar
+- **Nunca mais de 1 Reel a cada 4 h**, e de preferência 2 por dia (12:10 e 20:10 ET). Postar 3 no mesmo dia derrubou o 2º e o 3º.
+- Retatrutida merece ser reaproveitada num horário de pico, em outro formato (ex.: corte de 20 s "3 receptores" ou carrossel), sem repetir o mesmo vídeo no grid.
