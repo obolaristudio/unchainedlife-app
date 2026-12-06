@@ -1,3 +1,21 @@
+# Dependências e build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Variáveis de ambiente (nunca comitar chaves)
+.env
+.env.*
+!.env.example
+
+# Python
 __pycache__/
+
+# Graphify (o graph.json fica versionado de propósito)
 graphify-out/cache/
 graphify-out/cost.json
+
+# Editores
+.DS_Store
+*.log

@@ -69,15 +69,22 @@ eficácia pertence aqui até existir medição (ver Evidência).
   A `index.html` estática atual (gradiente roxo, submit via `alert()`) está
   aposentada e deve virar apenas o shell do Vite.
 
-**Quebrado hoje — o app não compila**
-- `App.tsx` importa de `./components/*`; os componentes estão na raiz.
-- `WaitlistForm.tsx` importa de `../lib/supabase`; o arquivo está em
-  `supabase.ts` na raiz.
-- `tsconfig.app.json` declara `include: ["src"]`; o diretório não existe
-  (`TS18003`).
-- A `index.html` não carrega `main.tsx`, então o React nunca monta.
-- Correção acordada: mover componentes para `src/components/`, `supabase.ts`
-  para `src/lib/`, e reduzir `index.html` ao shell com `<div id="root">`.
+**Estrutura (corrigida em 06/12/2026)**
+- Código em `src/`: `src/components/` (Hero, Features, SocialProof,
+  WaitlistForm, Footer), `src/lib/supabase.ts`, `src/App.tsx`,
+  `src/main.tsx`, `src/index.css`.
+- `index.html` é apenas o shell do Vite. A página estática paralela
+  (gradiente roxo, submit via `alert()` que descartava o e-mail) foi
+  removida.
+- Verificado: `tsc --noEmit` e `eslint` limpos, `vite build` passa, e o
+  React monta em 1440×900 e 390×844 sem erro de console.
+
+**Fragilidade conhecida, ainda não tratada**
+- `src/lib/supabase.ts` chama `createClient` direto com as variáveis de
+  ambiente, sem validar. Se `VITE_SUPABASE_URL` ou
+  `VITE_SUPABASE_ANON_KEY` faltarem no deploy, o módulo lança no import e
+  a página inteira fica **em branco**, sem mensagem. As variáveis estão
+  documentadas em `.env.example`.
 
 ## Brand Commitments
 
