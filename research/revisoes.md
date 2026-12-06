@@ -198,3 +198,22 @@ Views 98 · alcance 76 · curtidas 9 · comentários 7 (3 de seguidores + 4 noss
 ### Mudar
 - **Nunca mais de 1 Reel a cada 4 h**, e de preferência 2 por dia (12:10 e 20:10 ET). Postar 3 no mesmo dia derrubou o 2º e o 3º.
 - Retatrutida merece ser reaproveitada num horário de pico, em outro formato (ex.: corte de 20 s "3 receptores" ou carrossel), sem repetir o mesmo vídeo no grid.
+
+## 06/12/2026 20:30 BRT — varredura de comentários (tarefa agendada)
+
+Fila do ramo `media` verificada: 1 item `pendente` (`2026-12-06-secretina`, `publicar_apos` 2026-12-06 20:10 ET) **ainda não venceu** no momento da execução (18:26 ET). Nada publicado. Itens `agendado` não tocados.
+
+33 posts nos últimos 14 dias, 14 com comentários, 32 comentários lidos (incluindo respostas). Todos já tinham resposta do @obolari_academy, exceto **1**.
+
+### Caso para o Maxwell (NÃO respondido, por decisão de regra)
+- Comentário `18354406159250519`, no Reel [DgVXqDLPb17](https://www.instagram.com/reel/DgVXqDLPb17/) (survodutida), 04/12 21:19 UTC:
+  > "23 kg perdidos em 4 meses com Tirzepatida. Agora tô na Retatrutide e outros peptídeos pra secar as pelancas 🤣 Meu fornecedor tem grupo de clientes e tem um custo-benefício absurdo. Viva o Paraguai e que Deus proteja meu fornecedor 🤣🤣"
+- **Por que não respondi:** é propaganda de fornecedor de terceiros (regra "não responder: propaganda de terceiros") e qualquer resposta entraria em terreno de compra/fornecedor/promessa de resultado (Regra nº 1). Responder também daria destaque ao comentário no thread.
+- **Risco de conta (Regra nº 1):** o comentário anuncia publicamente, no perfil do Maxwell, um fornecedor de peptídeo injetável não aprovado (Retatrutida) vindo do Paraguai, junto com promessa de resultado em kg. Comentário de terceiro na seção de um post de saúde é exatamente o tipo de conteúdo que pesa contra o perfil em moderação.
+- **Decisão do Maxwell:** sugiro **ocultar** (hide) o comentário — ocultar não notifica a pessoa e não apaga para ela. Não ocultei nem apaguei nada por conta própria: mexer no comentário de outra pessoa não está nas regras desta tarefa.
+
+### Sem pendências
+- Nenhum comentário com a palavra "guia" sem envio: o único (06/12, `18135565666763710`) já tinha DM + resposta pública e está registrado em `research/guia-enviados.md`.
+- Nenhuma sugestão de peptídeo nova sem resposta.
+- Nenhum spam, ofensa, ameaça jurídica, pedido comercial ou relato de efeito colateral grave.
+- Revisão semanal de crescimento: não é segunda-feira; não se aplica.
