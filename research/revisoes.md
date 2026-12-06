@@ -156,3 +156,13 @@ Views 179 · alcance 155 · envios 0 · salvos 1 · curtidas 4 · comentários 1
 Pior retenção da série recente, mesmo em horário de pico (12:13 ET). Comparação mesmo período: sono e AVC 42,2 s (história), glúten 13,3 s, intestino 12,5 s.
 Leitura: o gancho irônico pede ao espectador que se identifique como "quem não gosta de musculação" (público estreito) e abre com cena genérica de academia; quem treina sai, quem não treina não se reconhece. Formato "lista de consequências" ≠ história.
 Conclusão das últimas 48 h: formato HISTÓRIA (pessoa + acontecimento + revelação) = 3–8× mais retenção que lista/ironia. Mesmo assim, alcance continua ~150–350 contas → distribuição travada por volume de posts da rotina (3/dia) e ausência de envios.
+
+## O que é um peptídeo? — 24 h (lido 06/12 19:21 UTC; postado 05/12 14:13 ET) · https://www.instagram.com/reel/DglAK-dBYUo/
+1º vídeo com o Maxwell gravado falando (+ ilustrações), 39 s, capa "EM 1 MINUTO".
+Views 316 · alcance 256 · curtidas 19 · comentários 1 · salvos 1 · envios 1 · interações 22 · tempo médio 10,1 s de 39 s (26%) · pulam nos 3 primeiros s: 43,1%.
+Comparação (24 h): sono e AVC 206 views / 42,2 s · glúten 357 / 13,3 s · sarcopenia 179 / 5,1 s · Cobre 4.504 / 17,8 s.
+Teste "rosto real destrava alcance?": **não, por enquanto.** O alcance ficou na mesma faixa da base (179–357). Envios (1) e salvos (1) continuam baixos.
+O que mudou: **curtidas 19, contra 4–5** nos Reels sem rosto (60 por mil views, contra 22–24). O rosto aumenta a ligação com quem já segue, mas não fez o Reel sair da base.
+Retenção: 10,1 s (26%) fica abaixo do formato história (sono 49%) e perto de glúten/intestino. 43% saem nos 3 primeiros s: a abertura ainda não prende.
+Limites do teste (n = 1): postado às 14:13 ET, fora do pico, e seguido de outros 2 Reels no mesmo dia (16:40 e 17:49), com menos de 4 h entre eles. Isso pode ter limitado a distribuição.
+Próximo teste: rosto do Maxwell + formato história + número-choque no 1º segundo, em 12:10 ou 20:10 ET, com 4 h livres antes e depois.
