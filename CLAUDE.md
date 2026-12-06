@@ -10,3 +10,10 @@ Rules:
 - A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
 - O mapa cobre só o código (scripts, skills com código, app). Regras da operação do Instagram, roteiros e legendas são Markdown: leia direto `.claude/skills/obolari-instagram/SKILL.md`.
 - Container novo sem graphify: `uv tool install graphifyy==0.9.94` (versão auditada). Sem ele instalado o hook é ignorado sem erro.
+
+## transcrição / legendas
+
+- `scripts/tx.py` faz a transcrição palavra a palavra usada pelas skills `video-falando`, `video-effects` e `obolari-instagram`. Ex.: `python3 scripts/tx.py videos/reel.mp4 --snap --srt legenda.srt`.
+- Container novo: `pip install -q faster-whisper` (o `tx.py` precisa) e, se quiser o CLI do whisper da OpenAI para conferência, `pip install -q openai-whisper`. `ffmpeg` e `yt-dlp` já vêm instalados.
+- Medido neste container (CPU, int8, 66 s de fala contínua, inclui ~3 s de carga do modelo): `small` 43 s / confiança média 0,963; `large-v3-turbo` 39 s / confiança média 0,995, com a mesma contagem de palavras. **Em CPU o turbo é mais rápido E mais preciso — prefira `--model large-v3-turbo`** para legenda final; `small` (padrão) serve para rascunho rápido.
+- Conta ~0,6x o tempo real: um Reel de 60 s leva ~40 s para transcrever.
