@@ -1,6 +1,11 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Oxintomodulina
+- Colecistocinina (CCK)
+- Motilina
+- Enfuvirtida (T-20)
+- Teduglutida (GLP-2)
 - GHK-Cu
 - BPC-157
 - Retatrutida
@@ -38,6 +43,8 @@
 | 2026-12-03 | Vancomicina | https://www.instagram.com/reel/DgghswTC7Cq/ |
 | 2026-12-04 | Leptina | https://www.instagram.com/reel/DgiP2zoz6gA/ |
 | 2026-12-04 | Peptídeos de colágeno | https://www.instagram.com/reel/DgjGewUgZ0w/ |
+| 2026-12-06 | Peptídeo YY (PYY) | agendado para 12:10 ET (fila.json) |
+| 2026-12-06 | Secretina | agendado para 20:10 ET (fila.json) |
 
 ## Notícia: política interina do HHS (EUA) — verificada em 07/11/2026
 - Publicada no Federal Register em 30/10/2026 (assinada 28/10, Sec. RFK Jr.). Enforcement discretion para farmácias 503A manipularem 6 peptídeos com receita: BPC-157, TB-500, Epitalon, Semax, KPV, MOTS-c. 10 condições (teste por lote, produto de ingrediente único, notificação de eventos adversos).
@@ -51,6 +58,8 @@
 ## Status pelo mundo (preencher só com fonte primária confirmada)
 | Peptídeo | EUA (FDA) | Brasil (Anvisa) | Rússia | Outros | Fonte |
 |---|---|---|---|---|---|
+| Peptídeo YY (PYY) | sem remédio aprovado | sem registro | — | nenhum país aprovou; PYY1875 (Novo Nordisk) parou na fase 2 por tolerabilidade, Roche descontinuou o CT-173, Lilly (nisotirostide) em fase 1 | revisões de pipeline de obesidade 2025–2026; Wulff et al., Obesity 2025 |
+| Secretina | secretina humana sintética **aprovada como teste de diagnóstico** (pâncreas exócrino, gastrinoma, CPRE) | não encontrei registro | — | — | bula da secretina humana (FDA) |
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |

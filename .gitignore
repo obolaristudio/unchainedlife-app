@@ -1,3 +1,5 @@
 __pycache__/
 graphify-out/cache/
 graphify-out/cost.json
+videos/*/work-*/
+videos/*/hf/.hyperframes/
