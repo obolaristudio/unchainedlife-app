@@ -1,6 +1,6 @@
 import Hero from './components/Hero';
 import Features from './components/Features';
-import SocialProof from './components/SocialProof';
+import Transparency from './components/Transparency';
 import WaitlistForm from './components/WaitlistForm';
 import Footer from './components/Footer';
 
@@ -13,7 +13,7 @@ function App() {
     <div className="min-h-screen">
       <Hero onCTAClick={scrollToWaitlist} />
       <Features />
-      <SocialProof />
+      <Transparency />
       <WaitlistForm />
       <Footer />
     </div>

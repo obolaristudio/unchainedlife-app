@@ -120,9 +120,19 @@ Consequências que todo trabalho futuro deve respeitar:
    de usuários.
 3. "87% de eficácia" é afirmação de resultado em saúde comportamental.
    Publicar sem base é risco legal e destrói a credibilidade junto a um
-   público que já foi enganado por promessas fáceis. A seção precisa ser
-   substituída por prova honesta de pré-lançamento (o método, os pilares, quem
-   está por trás) ou removida.
+   público que já foi enganado por promessas fáceis.
+
+**Resolvido em 06/12/2026.** `SocialProof.tsx` foi substituído por
+`src/components/Transparency.tsx`, que assume o pré-lançamento como
+argumento em vez de esconder: declara que não há estatística, depoimento nem
+contagem de usuários, e explica o que é pedido (só o e-mail) e o que é feito
+com ele. Também saíram "programa estruturado e **comprovado**"
+(`Features.tsx`) e "princípios cristãos **que transformam vidas**"
+(`Hero.tsx`), que eram a mesma classe de afirmação sem base.
+
+**Único ativo real disponível:** a palavra do fundador. O componente tem um
+bloco `founder` que só renderiza quando preenchido com texto autoral; está
+vazio até o Maxwell escrever. Esse conteúdo não pode ser gerado.
 
 ## Product Principles
 

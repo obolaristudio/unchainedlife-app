@@ -9,7 +9,7 @@ const features = [
   {
     icon: Calendar,
     title: 'Jornada de 90 dias',
-    description: 'Programa estruturado e comprovado que te guia passo a passo através da transformação completa.',
+    description: 'Programa estruturado que te guia passo a passo, do primeiro ao nonagésimo dia.',
   },
   {
     icon: Users,

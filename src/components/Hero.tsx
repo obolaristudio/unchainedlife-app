@@ -22,7 +22,7 @@ export default function Hero({ onCTAClick }: HeroProps) {
         </h1>
 
         <p className="text-xl sm:text-2xl text-blue-100 mb-12 max-w-3xl mx-auto leading-relaxed">
-          Supere o vício em pornografia com apoio de IA, comunidade anônima e princípios cristãos que transformam vidas.
+          Supere o vício em pornografia com apoio de IA, comunidade anônima e princípios cristãos.
         </p>
 
         <button
