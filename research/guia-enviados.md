@@ -35,3 +35,4 @@
 | 2026-11-07 | 18117144674275520 | @ezequiel36556 | Reel Dfa-JveAruC | Registro retroativo (18/11): já tinha resposta pública de DM enviada; nada reenviado |
 | 2026-11-07 | 18105982322337090 | @personal_nilvan_bb_ | Reel Dfa-JveAruC | Registro retroativo (18/11): já tinha resposta pública de DM enviada; nada reenviado |
 | 2026-11-07 | 17940345840399532 | @libelhula | Reel Dfa-JveAruC | Registro retroativo (18/11): já tinha resposta pública de DM enviada; nada reenviado |
+| 2026-12-06 | 18135565666763710 | @alexmboloveira | Reel DglREnsKoEp | Registro retroativo (06/12 12:3x UTC): já tinha resposta pública "Acabei de te mandar o guia no direct 📩" da execução anterior; nada reenviado |
