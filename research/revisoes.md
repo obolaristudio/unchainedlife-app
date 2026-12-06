@@ -166,3 +166,10 @@ O que mudou: **curtidas 19, contra 4–5** nos Reels sem rosto (60 por mil views
 Retenção: 10,1 s (26%) fica abaixo do formato história (sono 49%) e perto de glúten/intestino. 43% saem nos 3 primeiros s: a abertura ainda não prende.
 Limites do teste (n = 1): postado às 14:13 ET, fora do pico, e seguido de outros 2 Reels no mesmo dia (16:40 e 17:49), com menos de 4 h entre eles. Isso pode ter limitado a distribuição.
 Próximo teste: rosto do Maxwell + formato história + número-choque no 1º segundo, em 12:10 ou 20:10 ET, com 4 h livres antes e depois.
+
+## Comentários — rotina de 06/12 19:30 UTC (16:30 BRT)
+Varredura dos 33 Reels dos últimos 14 dias (22/11 a 06/12): 29 comentários lidos, 12 de outras pessoas, 10 já tinham resposta nossa.
+- **Respondido (1):** comentário `17873168625661941` no Reel da retatrutida (DglY6D8sr3R) — relato pessoal de perda de peso com tirzepatida, em espanhol. Resposta no modelo "já uso": sem dose, sem compra, sem promessa, com acompanhamento médico. Id da resposta: `18094304894243708`.
+- **NÃO respondido, caso para o Maxwell (1):** comentário `18354406159250519` no Reel de 29/11 (DgVXqDLPb17), de 04/12 21:19 UTC. A pessoa relata resultado e **divulga fornecedor do Paraguai com "grupo de clientes" e custo-benefício**. Enquadrado como propaganda de terceiros (não responder) + risco da Regra nº 1 (venda/onde comprar na própria publicação). Decisão de ocultar ou apagar é do Maxwell; nada foi apagado por aqui.
+- Nenhum pedido de GUIA novo (o de 06/12, `18135565666763710`, já estava atendido e registrado). Nenhuma sugestão nova de peptídeo.
+- Limite da API: o campo `username` não vem em comentários de terceiros, então as respostas vão sem @.
