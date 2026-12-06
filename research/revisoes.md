@@ -166,3 +166,14 @@ O que mudou: **curtidas 19, contra 4–5** nos Reels sem rosto (60 por mil views
 Retenção: 10,1 s (26%) fica abaixo do formato história (sono 49%) e perto de glúten/intestino. 43% saem nos 3 primeiros s: a abertura ainda não prende.
 Limites do teste (n = 1): postado às 14:13 ET, fora do pico, e seguido de outros 2 Reels no mesmo dia (16:40 e 17:49), com menos de 4 h entre eles. Isso pode ter limitado a distribuição.
 Próximo teste: rosto do Maxwell + formato história + número-choque no 1º segundo, em 12:10 ou 20:10 ET, com 4 h livres antes e depois.
+
+## Tesamorelina — 24 h (lido 06/12 21:46 UTC; postado 05/12 16:40 ET) · https://www.instagram.com/reel/DglREnsKoEp/
+Avatar HeyGen do Maxwell à mesa, 1,15x, hologramas HyperFrames. Gancho: "um peptídeo que entrega um bilhete pro seu cérebro".
+Views 104 · alcance 76 · curtidas 8 · comentários 3 · salvos 1 · envios 1 · interações 13 · tempo médio 16,5 s · **pulam nos 3 primeiros s: 67,1%**.
+Comparação (24 h): O que é um peptídeo? 316 / 10,1 s / pulam 43,1% · glúten 357 / 13,3 s · sono e AVC 206 / 42,2 s · sarcopenia 179 / 5,1 s · Cobre 4.504 / 17,8 s.
+Leitura:
+- **Menor alcance da série** (76 contas, abaixo até da base de ~150). Postado só 2h27 depois do anterior e 1h09 antes do Reta: 3 Reels em 3h36 dividiram a distribuição.
+- **2 em cada 3 saíram nos 3 primeiros s** (67% contra 43% do vídeo com o rosto real). Hipóteses: o avatar à mesa não prende como o rosto real, e o gancho em metáfora ("bilhete") é abstrato e não dá motivo imediato para ficar.
+- Quem passou do início ficou: 16,5 s em média, o melhor dos últimos 3 vídeos com o Maxwell. Comentários (3) e curtidas por view (77/mil) foram bons para o tamanho.
+- Nome pouco conhecido (tesamorelina), na mesma linha de calcitonina e octreotida, que ficaram em 200–430.
+Mudar: rosto real em vez de avatar nos próximos testes; gancho concreto (número ou fato que o público reconhece) no 1º segundo; nunca 2 Reels com menos de 4 h entre eles.
