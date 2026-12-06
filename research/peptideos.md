@@ -1,6 +1,7 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Cagrilintida (pedida nos comentários em 01/12; resposta pública já prometeu o vídeo)
 - GHK-Cu
 - BPC-157
 - Retatrutida
@@ -38,6 +39,7 @@
 | 2026-12-03 | Vancomicina | https://www.instagram.com/reel/DgghswTC7Cq/ |
 | 2026-12-04 | Leptina | https://www.instagram.com/reel/DgiP2zoz6gA/ |
 | 2026-12-04 | Peptídeos de colágeno | https://www.instagram.com/reel/DgjGewUgZ0w/ |
+| 2026-12-06 | Peptídeo YY (PYY) | https://www.instagram.com/reel/DgnZO_TTJpE/ |
 
 ## Notícia: política interina do HHS (EUA) — verificada em 07/11/2026
 - Publicada no Federal Register em 30/10/2026 (assinada 28/10, Sec. RFK Jr.). Enforcement discretion para farmácias 503A manipularem 6 peptídeos com receita: BPC-157, TB-500, Epitalon, Semax, KPV, MOTS-c. 10 condições (teste por lote, produto de ingrediente único, notificação de eventos adversos).
