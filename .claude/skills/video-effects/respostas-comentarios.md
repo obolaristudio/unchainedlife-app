@@ -51,6 +51,21 @@ Português do Brasil, simpático, curto, educativo — como o Maxwell falaria. T
 Dose, diluição, protocolo, frequência, "quanto usar", onde comprar, preço, fornecedor, link, "me chama no direct", diagnóstico ou orientação individual, promessa de resultado. Para perguntas desse tipo, responder com variações de:
 > "Isso precisa ser avaliado individualmente por um médico que acompanhe você. Aqui eu trago só o lado educativo 🙏"
 
+## Apagar na hora (autorizado pelo Maxwell em 06/12/2026 — não perguntar, só apagar e registrar)
+Comentário que **vende ou direciona para compra** de peptídeo, medicamento, hormônio ou suplemento é apagado na hora com `INSTAGRAM_DELETE_COMMENT`, sem avisar antes e sem responder. Isso inclui:
+- divulgar fornecedor, vendedor, loja, farmácia de manipulação, "grupo de clientes", importação ou país de origem como fonte de compra;
+- oferecer o produto a outras pessoas, passar preço, tabela, custo-benefício, contato, WhatsApp, Telegram, link ou "chama no direct";
+- qualquer propaganda de terceiro em cima do conteúdo do Maxwell.
+
+Motivo: é o que mais arrisca a conta (Regra nº 1) — venda de medicamento irregular nos comentários do perfil dele.
+
+**Não apagar** (continuam como antes):
+- Quem só *pergunta* onde comprar ("onde encontro isso?") → resposta educativa padrão, sem apagar.
+- Relato pessoal de uso, sem divulgar fornecedor ("uso tirzepatida com acompanhamento médico") → resposta educativa, sem apagar.
+- Crítica, ofensa, provocação, política/religião → não responder e **não apagar**, só registrar.
+
+Registrar cada exclusão em `research/comentarios-sensiveis.md` (id, @, post, motivo) e citar no relatório. Não precisa avisar o Maxwell caso a caso.
+
 ## Não responder (só registrar no resumo)
 - Spam, bots, golpes, links suspeitos, propaganda de terceiros.
 - Ofensas, provocação, ataque pessoal, política/religião. Não discutir.
