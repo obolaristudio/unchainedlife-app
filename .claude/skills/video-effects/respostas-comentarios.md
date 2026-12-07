@@ -52,19 +52,35 @@ Dose, diluição, protocolo, frequência, "quanto usar", onde comprar, preço, f
 > "Isso precisa ser avaliado individualmente por um médico que acompanhe você. Aqui eu trago só o lado educativo 🙏"
 
 ## Apagar na hora (autorizado pelo Maxwell em 06/12/2026 — não perguntar, só apagar e registrar)
-Comentário que **vende ou direciona para compra** de peptídeo, medicamento, hormônio ou suplemento é apagado na hora com `INSTAGRAM_DELETE_COMMENT`, sem avisar antes e sem responder. Isso inclui:
+Duas famílias de comentário são apagadas na hora com `INSTAGRAM_DELETE_COMMENT`, sem avisar antes e sem responder.
+
+### 1. Tentativa de venda (ou qualquer coisa nesse sentido)
+Qualquer comentário que venda, ofereça, anuncie ou direcione para a compra de peptídeo, medicamento, hormônio, suplemento, protocolo, consulta, curso ou serviço:
 - divulgar fornecedor, vendedor, loja, farmácia de manipulação, "grupo de clientes", importação ou país de origem como fonte de compra;
-- oferecer o produto a outras pessoas, passar preço, tabela, custo-benefício, contato, WhatsApp, Telegram, link ou "chama no direct";
-- qualquer propaganda de terceiro em cima do conteúdo do Maxwell.
+- oferecer o produto a outras pessoas, passar preço, tabela, custo-benefício, contato, WhatsApp, Telegram, @ de outro perfil, link ou "chama no direct";
+- insinuar a venda sem dizer o nome ("tenho como conseguir", "sei de um lugar", "me procura que eu resolvo", "trabalho com isso");
+- propaganda de terceiro, divulgação do próprio perfil/produto, spam, bot, golpe, link suspeito.
+
+Na dúvida entre "está vendendo" e "está perguntando": se o comentário **oferece** algo a alguém, apaga; se só **pergunta**, responde.
 
 Motivo: é o que mais arrisca a conta (Regra nº 1) — venda de medicamento irregular nos comentários do perfil dele.
 
-**Não apagar** (continuam como antes):
-- Quem só *pergunta* onde comprar ("onde encontro isso?") → resposta educativa padrão, sem apagar.
-- Relato pessoal de uso, sem divulgar fornecedor ("uso tirzepatida com acompanhamento médico") → resposta educativa, sem apagar.
-- Crítica, ofensa, provocação, política/religião → não responder e **não apagar**, só registrar.
+### 2. Comentário malicioso contra o trabalho do Maxwell
+Comentário cuja intenção é denegrir o Maxwell ou o conteúdo dele, não discutir o assunto:
+- xingamento, deboche, ataque pessoal, ataque à aparência, à idade ou ao corpo dele;
+- chamar de golpe, charlatão, picareta, "vende ilusão", "só quer like", acusação de mentira sem argumento;
+- ameaça, assédio, comentário repetido de hater, provocação para brigar.
 
-Registrar cada exclusão em `research/comentarios-sensiveis.md` (id, @, post, motivo) e citar no relatório. Não precisa avisar o Maxwell caso a caso.
+Não responder, não discutir, só apagar e registrar.
+
+### Não apagar (importante — isso NÃO é malicioso nem venda)
+- Quem só **pergunta** onde comprar ("onde encontro isso?") → resposta educativa padrão.
+- **Relato pessoal** de uso sem divulgar fornecedor ("uso tirzepatida com acompanhamento médico") → resposta educativa.
+- **Discordância ou correção de boa-fé**, mesmo seca ou mal-educada no tom, desde que fale do conteúdo: "remédio não, medicamento", "faltou citar tal estudo", "discordo dessa parte" → responder com educação. Apagar correção legítima passa a imagem de censura e sai mais caro que a crítica.
+- **Crítica a terceiros** (Anvisa, FDA, indústria, governo), reclamação do sistema, ceticismo com a indústria → não é ataque ao Maxwell: responder ou ignorar, sem apagar.
+- Política/religião → não responder e não apagar, só registrar.
+
+Registrar cada exclusão em `research/comentarios-sensiveis.md` (id, @, post, motivo) e citar no relatório. Não precisa avisar o Maxwell caso a caso; avisar só se o volume de exclusões num dia passar de 5 (pode ser ataque coordenado) ou se vier ameaça séria/jurídica.
 
 ## Não responder (só registrar no resumo)
 - Spam, bots, golpes, links suspeitos, propaganda de terceiros.
