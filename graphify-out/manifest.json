@@ -1733,15 +1733,15 @@
     "semantic_hash": ""
   },
   ".claude/skills/profecias-ocultas/SKILL.md": {
-    "mtime": 1796313211.1651752,
-    "seen": 1796313248.0134614,
-    "ast_hash": "dcac3180261fe9993b72766788c45a89",
+    "mtime": 1796936228.2482848,
+    "seen": 1796936238.2254567,
+    "ast_hash": "32da2883f285225be5bc6d0f1d64cf99",
     "semantic_hash": ""
   },
   ".claude/skills/profecias-ocultas/historico.md": {
-    "mtime": 1796313219.7571757,
-    "seen": 1796313248.013463,
-    "ast_hash": "d1c8bcebb40e938ae21f1c42ba09f04e",
+    "mtime": 1796936221.265898,
+    "seen": 1796936238.2254581,
+    "ast_hash": "19bd540880bdf814efc9d876ca24de89",
     "semantic_hash": ""
   },
   ".claude/skills/profecias-ocultas/testes7s/s01_legenda.txt": {
@@ -2102,6 +2102,24 @@
     "mtime": 1796313223.2183938,
     "seen": 1796313248.0089173,
     "ast_hash": "5c9f7c5f89f7dce9389ef5d44a79609b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/profecias-ocultas/so_texto/build43.py": {
+    "mtime": 1796936221.2761369,
+    "seen": 1796936238.2216733,
+    "ast_hash": "295ec839ac2dbfc41b3245a78eb796d3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/profecias-ocultas/so_texto/capas43.py": {
+    "mtime": 1796936221.2761502,
+    "seen": 1796936238.2216945,
+    "ast_hash": "892b587638fc25414ccc9bf5208b5699",
+    "semantic_hash": ""
+  },
+  ".claude/skills/profecias-ocultas/so_texto/render43.py": {
+    "mtime": 1796936221.2761047,
+    "seen": 1796936238.2217143,
+    "ast_hash": "5c0fd80ce9e96830f817df7f3fc3807e",
     "semantic_hash": ""
   }
 }
