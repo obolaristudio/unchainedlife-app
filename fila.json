@@ -705,11 +705,14 @@
   },
   {
     "id": "2026-11-27-vontade-doce",
-    "status": "pronto",
-    "publicar_apos": null,
-    "video_url": "https://res-prod.buzzy.now/file-service/a231cec2-5ba9-41e2-940f-f9bcf34c01c0.mp4",
+    "status": "agendado",
+    "publicar_apos": "2026-12-11 12:10",
+    "video_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@4b7b7c33f65e97d48dc2c6fd040f2d28df6b2db3/reel_2026-11-27_vontade-doce.mp4",
     "legenda_arquivo": "videos/vontade-doce/legenda.txt (ramo main)",
-    "obs": "Aguardando horário do Maxwell"
+    "obs": "Aguardando horário do Maxwell | Agendado para 11/12 12:10 ET; vídeo recomprimido para 1650k (<20 MB jsDelivr).",
+    "cover_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@4b7b7c33f65e97d48dc2c6fd040f2d28df6b2db3/capa_2026-11-27_vontade-doce.jpg",
+    "caption": "Você sabia? A sua vontade de doce pode não ser sua. 🍫⚡ Ela pode ser um sinal elétrico vindo da barriga.\n\n⚡ Cada emoção é uma descarga\nO sódio (o sal) entra no neurônio e o potássio sai. Depois, uma bombinha na célula põe tudo de volta. Essa bomba consome cerca de metade da energia do cérebro. O sal é a \"moeda\" do seu sistema nervoso: como um Pix, o dinheiro não some, só muda de conta. 🪙\n\n🧂 Insulina alta segura sal\nNum estudo clássico com 6 pessoas, a insulina alta cortou quase pela metade o sódio que saía na urina.\n\n🍬 E o doce?\nEm 2020, um estudo na revista Nature mostrou, em camundongos, que o açúcar no intestino acende o nervo vago, o fio que liga a barriga ao cérebro. Quando os cientistas \"calaram\" esse fio, a preferência pelo doce não se formou.\n\n🦠 E as bactérias?\nDesde 2014, pesquisadores levantam a hipótese de que bactérias do intestino influenciam o que temos vontade de comer. Ainda é uma ideia em estudo.\n\n🔔 Resumo: aquela urgência de doce pode ser só uma notificação. Você não precisa responder na hora.\n\n💬 A que horas a vontade de doce te chama? Comenta aqui 👇\n📤 Manda pra quem ataca o doce à noite.\n📩 Comenta GUIA que eu te mando o guia gratuito da Obolari Academy.\n\nFontes: Attwell & Laughlin, J Cereb Blood Flow Metab 2001 · DeFronzo et al., J Clin Invest 1975 · Tan et al., Nature 2020 · Alcock et al., BioEssays 2014.\n\nConteúdo educativo: não é recomendação médica nem substitui avaliação individual. Converse com o seu médico.\n\n#vontadededoce #doce #acucar #insulina #intestino #nervovago #microbiota #cerebro #neurociencia #saude #obolariacademy",
+    "fuso": "America/New_York"
   },
   {
     "id": "2026-11-28-matrixyl",
