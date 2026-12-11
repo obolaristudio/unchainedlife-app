@@ -1,0 +1,326 @@
+{
+ "T": 95.8,
+ "serie": "PEPTÍDEOS · TEDUGLUTIDA",
+ "scenes": [
+  [
+   0.0,
+   "3779",
+   1.0
+  ],
+  [
+   3.3,
+   "23300",
+   1.0
+  ],
+  [
+   5.4,
+   "23558",
+   2.0
+  ],
+  [
+   7.7,
+   "26085",
+   1.0
+  ],
+  [
+   10.4,
+   "3777",
+   1.0
+  ],
+  [
+   13.7,
+   "24752",
+   1.0
+  ],
+  [
+   16.3,
+   "26084",
+   1.0
+  ],
+  [
+   18.9,
+   "3950",
+   1.0
+  ],
+  [
+   21.6,
+   "46749",
+   1.0
+  ],
+  [
+   24.0,
+   "23377",
+   1.0
+  ],
+  [
+   26.5,
+   "24084",
+   1.0
+  ],
+  [
+   29.8,
+   "46749",
+   3.0
+  ],
+  [
+   32.1,
+   "24084",
+   5.0
+  ],
+  [
+   34.5,
+   "3777",
+   4.0
+  ],
+  [
+   37.3,
+   "23558",
+   5.0
+  ],
+  [
+   39.7,
+   "12141",
+   1.0
+  ],
+  [
+   42.0,
+   "3779",
+   4.0
+  ],
+  [
+   45.6,
+   "3950",
+   3.0
+  ],
+  [
+   47.3,
+   "24240",
+   1.0
+  ],
+  [
+   49.9,
+   "23300",
+   4.0
+  ],
+  [
+   52.9,
+   "34273",
+   1.0
+  ],
+  [
+   55.3,
+   "23377",
+   4.0
+  ],
+  [
+   58.9,
+   "2863",
+   1.0
+  ],
+  [
+   61.4,
+   "46749",
+   6.0
+  ],
+  [
+   64.6,
+   "40703",
+   1.0
+  ],
+  [
+   68.1,
+   "23046",
+   1.0
+  ],
+  [
+   70.3,
+   "24084",
+   2.0
+  ],
+  [
+   73.4,
+   "23558",
+   6.0
+  ],
+  [
+   76.9,
+   "34273",
+   3.0
+  ],
+  [
+   79.3,
+   "12141",
+   4.0
+  ],
+  [
+   82.7,
+   "3779",
+   6.0
+  ],
+  [
+   85.5,
+   "26085",
+   4.0
+  ],
+  [
+   88.9,
+   "23300",
+   6.0
+  ],
+  [
+   91.5,
+   "24752",
+   4.0
+  ]
+ ],
+ "heads": [
+  [
+   0,
+   5.4,
+   "Um peptídeo que faz o<br><span>intestino crescer</span>",
+   "e não é o que viralizou"
+  ],
+  [
+   5.4,
+   8.9,
+   "Série <span>um peptídeo por vídeo</span>",
+   "hoje: a teduglutida"
+  ],
+  [
+   8.9,
+   16.4,
+   "O intestino solta<br>o <b>GLP-2</b>",
+   "primo do GLP-1, o das canetas"
+  ],
+  [
+   16.4,
+   24.0,
+   "Ele dura <span>poucos minutos</span>",
+   "uma enzima corta ele na hora"
+  ],
+  [
+   24.0,
+   32.1,
+   "Trocaram <b>1 conta</b> do colar",
+   "na posição 2 · a enzima não corta mais"
+  ],
+  [
+   32.1,
+   37.3,
+   "<span>Teduglutida</span>: 33 aminoácidos",
+   "feita em laboratório, a partir de uma bactéria"
+  ],
+  [
+   37.3,
+   49.9,
+   "Deixa as <span>vilosidades</span> mais altas",
+   "os pelinhos que absorvem a comida"
+  ],
+  [
+   49.9,
+   61.4,
+   "<b>86 adultos</b> · 24 semanas",
+   "63% reduziram o soro na veia · placebo 30%"
+  ],
+  [
+   61.4,
+   76.9,
+   "Essa molécula é <span>aprovada</span>",
+   "🇺🇸 FDA 2012 · 🇪🇺 Europa 2012 · 🇧🇷 Anvisa 2018"
+  ],
+  [
+   76.9,
+   82.7,
+   "Sempre com <span>receita</span> e médico",
+   "a bula traz um alerta sobre pólipos"
+  ],
+  [
+   82.7,
+   95.8,
+   "Um peptídeo <b>pode virar remédio</b>",
+   "o caminho passa por estudo em gente"
+  ]
+ ],
+ "stamps": [
+  [
+   28.0,
+   2.0,
+   "1 CONTA",
+   1200
+  ],
+  [
+   61.4,
+   2.2,
+   "APROVADA",
+   1200
+  ]
+ ],
+ "cta": [
+  92.9,
+  "Comenta aqui 👇"
+ ],
+ "rep": {
+  "peptídio": "peptídeo",
+  "peptídio.": "peptídeo.",
+  "Naseu": "Nasceu"
+ },
+ "repts": {
+  "7.8": "teduglutida.",
+  "8.02": "",
+  "8.16": "",
+  "32.22": "teduglutida:",
+  "32.38": "",
+  "32.54": "",
+  "42.78": "teduglutida",
+  "42.86": "",
+  "42.96": "",
+  "31.7": "Nasceu",
+  "44.54": "vilosidades,",
+  "57.66": "quinto",
+  "88.36": "em gente.",
+  "12.34": "GLP-2,",
+  "14.3": "GLP-1,"
+ },
+ "keys": [
+  "intestino",
+  "crescer",
+  "teduglutida",
+  "teduglutida.",
+  "teduglutida:",
+  "GLP-2",
+  "GLP-1",
+  "canetas",
+  "enzima",
+  "colar",
+  "conta",
+  "2",
+  "33",
+  "aminoácidos",
+  "bactéria",
+  "vilosidades",
+  "pelinhos",
+  "comida",
+  "86",
+  "adultos",
+  "24",
+  "63",
+  "30",
+  "placebo",
+  "aprovada",
+  "FDA",
+  "Europa",
+  "Brasil",
+  "Anvisa",
+  "2012",
+  "2018",
+  "2021",
+  "receita",
+  "pólipos",
+  "remédio",
+  "verdade",
+  "gente",
+  "quinto",
+  "soro",
+  "veia"
+ ]
+}

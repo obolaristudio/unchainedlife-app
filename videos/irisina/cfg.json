@@ -1,0 +1,309 @@
+{
+ "T": 94.1,
+ "serie": "PEPTÍDEOS · IRISINA",
+ "scenes": [
+  [
+   0.0,
+   "44411",
+   1.0
+  ],
+  [
+   3.5,
+   "4503",
+   0.5
+  ],
+  [
+   6.2,
+   "23618",
+   1.0
+  ],
+  [
+   10.3,
+   "52088",
+   0.5
+  ],
+  [
+   13.0,
+   "44416",
+   1.0
+  ],
+  [
+   15.3,
+   "24144",
+   1.0
+  ],
+  [
+   17.5,
+   "23806",
+   2.0
+  ],
+  [
+   19.9,
+   "44420",
+   0.5
+  ],
+  [
+   22.3,
+   "11852",
+   1.0
+  ],
+  [
+   25.1,
+   "3952",
+   0.5
+  ],
+  [
+   28.0,
+   "32807",
+   0.8
+  ],
+  [
+   30.6,
+   "32809",
+   0.8
+  ],
+  [
+   32.8,
+   "4712",
+   1.0
+  ],
+  [
+   35.7,
+   "3952",
+   4.0
+  ],
+  [
+   37.8,
+   "22999",
+   1.0
+  ],
+  [
+   40.1,
+   "52088",
+   3.0
+  ],
+  [
+   42.6,
+   "44411",
+   5.0
+  ],
+  [
+   46.6,
+   "23618",
+   6.0
+  ],
+  [
+   48.2,
+   "27039",
+   1.0
+  ],
+  [
+   52.4,
+   "21872",
+   2.0
+  ],
+  [
+   54.4,
+   "23618",
+   3.0
+  ],
+  [
+   58.0,
+   "4712",
+   4.0
+  ],
+  [
+   60.4,
+   "22999",
+   5.0
+  ],
+  [
+   64.1,
+   "3952",
+   2.0
+  ],
+  [
+   66.5,
+   "11852",
+   5.0
+  ],
+  [
+   69.9,
+   "5636",
+   1.0
+  ],
+  [
+   73.9,
+   "23806",
+   6.0
+  ],
+  [
+   76.5,
+   "44416",
+   1.0
+  ],
+  [
+   78.4,
+   "44420",
+   3.0
+  ],
+  [
+   82.5,
+   "32809",
+   1.0
+  ],
+  [
+   86.7,
+   "52088",
+   6.0
+  ],
+  [
+   90.9,
+   "44411",
+   3.0
+  ]
+ ],
+ "heads": [
+  [
+   0,
+   6.2,
+   "Em <b>2012</b>, em Harvard",
+   "descobriram um hormônio novo"
+  ],
+  [
+   6.2,
+   11.9,
+   "<span>ÍRIS</span>, a mensageira",
+   "por isso o nome: irisina"
+  ],
+  [
+   11.9,
+   15.3,
+   "Série <span>um peptídeo por vídeo</span>",
+   "hoje: a irisina"
+  ],
+  [
+   15.3,
+   22.3,
+   "Um colar de <b>112 contas</b>",
+   "aminoácidos são as contas do colar"
+  ],
+  [
+   22.3,
+   28.0,
+   "Guardada no <span>músculo</span>",
+   "presa numa proteína: FNDC5"
+  ],
+  [
+   28.0,
+   35.7,
+   "Você treina? <span>Ela sai</span>",
+   "o corpo corta e manda pelo sangue"
+  ],
+  [
+   35.7,
+   46.6,
+   "O recado chega na <span>gordura</span>",
+   "branca guarda · marrom queima"
+  ],
+  [
+   46.6,
+   54.4,
+   "2015: <b>“irisina, um mito”</b>",
+   "um grupo na Alemanha duvidou"
+  ],
+  [
+   54.4,
+   64.1,
+   "Harvard <span>respondeu</span>",
+   "uma máquina que pesa molécula por molécula"
+  ],
+  [
+   64.1,
+   69.9,
+   "Estava lá. <span>No sangue</span>",
+   "mais alta em quem treinou 12 semanas"
+  ],
+  [
+   69.9,
+   76.5,
+   "2018: acharam a <span>fechadura</span>",
+   "em pessoas, os estudos ainda são pequenos"
+  ],
+  [
+   76.5,
+   86.7,
+   "<b>Nenhum país</b> tem remédio de irisina",
+   "🇺🇸 FDA · 🇧🇷 Anvisa · 🇪🇺 EMA"
+  ],
+  [
+   86.7,
+   94.1,
+   "Como aumentar a sua?",
+   "<span>Mexer o corpo</span>"
+  ]
+ ],
+ "stamps": [
+  [
+   53.4,
+   2.0,
+   "UM MITO?",
+   1200
+  ],
+  [
+   64.1,
+   2.2,
+   "ESTAVA LÁ",
+   1200
+  ]
+ ],
+ "cta": [
+  90.9,
+  "Comenta aqui 👇"
+ ],
+ "rep": {
+  "irizina.": "irisina.",
+  "irizina,": "irisina,",
+  "irizina": "irisina",
+  "iris,": "Íris,",
+  "Fndc5.": "FNDC5.",
+  "peptídio": "peptídeo"
+ },
+ "repts": {
+  "43.26": "como",
+  "43.42": "a",
+  "44.26": "que"
+ },
+ "keys": [
+  "irisina",
+  "Harvard",
+  "hormônio",
+  "músculo",
+  "sangue",
+  "112",
+  "contas",
+  "gordura",
+  "marrom",
+  "mito",
+  "Alemanha",
+  "moléculas",
+  "fechadura",
+  "remédio",
+  "país",
+  "mundo",
+  "corpo",
+  "treina",
+  "2012",
+  "2015",
+  "2018",
+  "deusa",
+  "aminoácidos",
+  "Íris",
+  "FNDC5",
+  "branca",
+  "calor",
+  "energia",
+  "pequenos",
+  "12"
+ ]
+}

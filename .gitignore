@@ -1,3 +1,10 @@
 __pycache__/
 graphify-out/cache/
 graphify-out/cost.json
+videos/*/stock/
+videos/*/sc_*.mp4
+videos/*/bg.mp4
+videos/*/mudo.mp4
+videos/*/list.txt
+videos/*/_capa.html
+videos/*/reel_cdn.mp4

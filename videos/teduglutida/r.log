@@ -1,0 +1,10 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at /home/user/unchainedlife-app/videos/_build/render.cjs:17:13 {
+  log: []
+}
+
+Node.js v22.23.5
