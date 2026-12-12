@@ -17,6 +17,7 @@
 ## Já explicados
 | Data | Peptídeo | Link do post |
 |---|---|---|
+| 2026-12-12 | Teduglutida | https://www.instagram.com/reel/Dg1ID01BEHg/ |
 | 2026-10-31 | Semaglutida | https://www.instagram.com/reel/DfKephWjcyv/ |
 | 2026-11-17 | Elamipretida (SS-31) | https://www.instagram.com/reel/Df2sDqJmfIG/ |
 | 2026-11-17 | Ocitocina | https://www.instagram.com/reel/Df3UyYUmJJD/ |
