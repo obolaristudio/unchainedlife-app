@@ -1,0 +1,287 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Bar,DejaVu Sans Mono,26,&H004BEFCB,&H004BEFCB,&H00141414,&H00000000,-1,0,0,0,100,100,6,0,1,0,0,8,40,40,70,1
+Style: Foot,DejaVu Sans Mono,21,&H00BFBFBF,&H00BFBFBF,&H00141414,&H00000000,0,0,0,0,100,100,4,0,1,2,0,2,40,40,96,1
+Style: Tag,DejaVu Sans Mono,30,&H00141414,&H00141414,&H004BEFCB,&H004BEFCB,-1,0,0,0,100,100,8,0,3,10,0,8,40,40,170,1
+Style: Head,Inter,74,&H00141414,&H00141414,&H00E6EFF2,&H00E6EFF2,-1,0,0,0,100,100,0,0,3,16,0,8,70,70,235,1
+Style: Pill,Inter,44,&H00141414,&H00141414,&H004BEFCB,&H004BEFCB,-1,0,0,0,100,100,0,0,3,14,0,2,80,80,640,1
+Style: Big,Inter,150,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00000000,-1,0,0,0,100,100,0,0,1,8,4,2,60,60,700,1
+Style: Cap,Inter,56,&H00141414,&H00141414,&H00F6FAFB,&H00F6FAFB,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,300,1
+Style: Fx,Inter,20,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:28.00,Bar,,0,0,0,,{\c&H004BEFCB}●{\c&H00FFFFFF&} OBOLARI ACADEMY   {\c&H004BEFCB}· PEPTIDEOS · ECNOGLUTIDA
+Dialogue: 0,0:00:00.00,0:01:28.00,Foot,,0,0,0,,@OBOLARI_ACADEMY  ·  CONTEÚDO EDUCATIVO  ·  NÃO É RECOMENDAÇÃO MÉDICA
+Dialogue: 5,0:00:06.20,0:00:06.38,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:00:15.80,0:00:15.98,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:00:24.70,0:00:24.88,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:00:31.90,0:00:32.08,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:00:39.10,0:00:39.28,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:00:50.50,0:00:50.68,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:01:02.40,0:01:02.58,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:01:15.10,0:01:15.28,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 5,0:01:21.20,0:01:21.38,Fx,,0,0,0,,{\p1\bord0\shad0\1a&H9A&\fad(0,170)}m 0 0 l 1080 0 l 1080 1920 l 0 1920{\p0}
+Dialogue: 3,0:00:00.30,0:00:06.00,Tag,,0,0,0,,{\fad(120,120)}NOTÍCIA
+Dialogue: 3,0:00:00.30,0:00:06.00,Head,,0,0,0,,{\fad(140,140)}A caneta que a\NChina aprovou
+Dialogue: 3,0:00:06.30,0:00:15.60,Tag,,0,0,0,,{\fad(120,120)}O QUE É
+Dialogue: 3,0:00:06.30,0:00:15.60,Head,,0,0,0,,{\fad(140,140)}Ecnoglutida:\Nparente do GLP-1
+Dialogue: 3,0:00:15.90,0:00:24.50,Tag,,0,0,0,,{\fad(120,120)}COMO AGE
+Dialogue: 3,0:00:15.90,0:00:24.50,Head,,0,0,0,,{\fad(140,140)}O recado do\Nintestino
+Dialogue: 3,0:00:24.80,0:00:31.80,Tag,,0,0,0,,{\fad(120,120)}MECANISMO
+Dialogue: 3,0:00:24.80,0:00:31.80,Head,,0,0,0,,{\fad(140,140)}Um botão só,\Ndentro da célula
+Dialogue: 3,0:00:32.10,0:00:39.00,Tag,,0,0,0,,{\fad(120,120)}DE ONDE VEIO
+Dialogue: 3,0:00:32.10,0:00:39.00,Head,,0,0,0,,{\fad(140,140)}Nasceu em\NHangzhou
+Dialogue: 3,0:00:39.30,0:00:50.30,Tag,,0,0,0,,{\fad(120,120)}FASE 3
+Dialogue: 3,0:00:39.30,0:00:50.30,Head,,0,0,0,,{\fad(140,140)}Estudo SLIMMER
+Dialogue: 3,0:00:50.70,0:01:02.30,Tag,,0,0,0,,{\fad(120,120)}NMPA · 2026
+Dialogue: 3,0:00:50.70,0:01:02.30,Head,,0,0,0,,{\fad(140,140)}Aprovada\Nna China
+Dialogue: 3,0:01:02.60,0:01:07.80,Tag,,0,0,0,,{\fad(120,120)}STATUS REGULATÓRIO
+Dialogue: 3,0:01:02.60,0:01:07.80,Head,,0,0,0,,{\fad(140,140)}E no resto\Ndo mundo
+Dialogue: 3,0:01:08.00,0:01:14.90,Tag,,0,0,0,,{\fad(120,120)}LIMITE DOS ESTUDOS
+Dialogue: 3,0:01:08.00,0:01:14.90,Head,,0,0,0,,{\fad(140,140)}O que ainda\Nfalta saber
+Dialogue: 3,0:01:15.20,0:01:21.00,Tag,,0,0,0,,{\fad(120,120)}O DETALHE
+Dialogue: 3,0:01:15.20,0:01:21.00,Head,,0,0,0,,{\fad(140,140)}A China chegou\Nprimeiro
+Dialogue: 3,0:01:21.40,0:01:28.00,Tag,,0,0,0,,{\fad(120,120)}CONTEÚDO EDUCATIVO
+Dialogue: 3,0:01:21.40,0:01:28.00,Head,,0,0,0,,{\fad(140,140)}Converse com\No seu médico
+Dialogue: 4,0:00:43.30,0:00:50.30,Pill,,0,0,700,,{\fad(130,130)}15,4% do peso em 48 semanas
+Dialogue: 4,0:00:50.90,0:00:56.00,Pill,,0,0,700,,{\fad(130,130)}jan/2026 · diabetes tipo 2
+Dialogue: 4,0:00:56.40,0:01:02.30,Pill,,0,0,700,,{\fad(130,130)}mar/2026 · controle do peso
+Dialogue: 4,0:01:02.80,0:01:05.50,Pill,,0,0,700,,{\fad(130,130)}EUA · FDA: ainda não aprovou
+Dialogue: 4,0:01:05.90,0:01:07.80,Pill,,0,0,700,,{\fad(130,130)}BRASIL · ANVISA: sem registro
+Dialogue: 4,0:01:08.20,0:01:14.90,Pill,,0,0,700,,{\fad(130,130)}estudos feitos com adultos chineses
+Dialogue: 4,0:01:25.70,0:01:28.00,Pill,,0,0,760,,{\fad(130,130)}Comenta aqui ↓
+Dialogue: 6,0:00:00.00,0:00:00.38,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Existe{\c&H00141414\fscx100\fscy100} uma caneta de
+Dialogue: 6,0:00:00.38,0:00:00.56,Cap,,0,0,0,,Existe {\c&H00FF7B3D\fscx112\fscy112}uma{\c&H00141414\fscx100\fscy100} caneta de
+Dialogue: 6,0:00:00.56,0:00:01.00,Cap,,0,0,0,,Existe uma {\c&H00FF7B3D\fscx112\fscy112}caneta{\c&H00141414\fscx100\fscy100} de
+Dialogue: 6,0:00:01.00,0:00:01.16,Cap,,0,0,0,,Existe uma caneta {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:01.16,0:00:01.68,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}emagrecimento{\c&H00141414\fscx100\fscy100} aprovada e vendida
+Dialogue: 6,0:00:01.68,0:00:02.58,Cap,,0,0,0,,emagrecimento {\c&H00FF7B3D\fscx112\fscy112}aprovada{\c&H00141414\fscx100\fscy100} e vendida
+Dialogue: 6,0:00:02.58,0:00:02.74,Cap,,0,0,0,,emagrecimento aprovada {\c&H00FF7B3D\fscx112\fscy112}e{\c&H00141414\fscx100\fscy100} vendida
+Dialogue: 6,0:00:02.74,0:00:03.10,Cap,,0,0,0,,emagrecimento aprovada e {\c&H00FF7B3D\fscx112\fscy112}vendida{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:03.10,0:00:03.26,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}na{\c&H00141414\fscx100\fscy100} China que quase
+Dialogue: 6,0:00:03.26,0:00:03.66,Cap,,0,0,0,,na {\c&H00FF7B3D\fscx112\fscy112}China{\c&H00141414\fscx100\fscy100} que quase
+Dialogue: 6,0:00:03.66,0:00:04.02,Cap,,0,0,0,,na China {\c&H00FF7B3D\fscx112\fscy112}que{\c&H00141414\fscx100\fscy100} quase
+Dialogue: 6,0:00:04.02,0:00:04.50,Cap,,0,0,0,,na China que {\c&H00FF7B3D\fscx112\fscy112}quase{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:04.50,0:00:04.88,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}ninguém{\c&H00141414\fscx100\fscy100} no Brasil conhece.
+Dialogue: 6,0:00:04.88,0:00:05.14,Cap,,0,0,0,,ninguém {\c&H00FF7B3D\fscx112\fscy112}no{\c&H00141414\fscx100\fscy100} Brasil conhece.
+Dialogue: 6,0:00:05.14,0:00:05.42,Cap,,0,0,0,,ninguém no {\c&H00FF7B3D\fscx112\fscy112}Brasil{\c&H00141414\fscx100\fscy100} conhece.
+Dialogue: 6,0:00:05.42,0:00:06.24,Cap,,0,0,0,,ninguém no Brasil {\c&H00FF7B3D\fscx112\fscy112}conhece.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:06.24,0:00:06.30,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}O{\c&H00141414\fscx100\fscy100} nome dela é
+Dialogue: 6,0:00:06.30,0:00:06.44,Cap,,0,0,0,,O {\c&H00FF7B3D\fscx112\fscy112}nome{\c&H00141414\fscx100\fscy100} dela é
+Dialogue: 6,0:00:06.44,0:00:06.76,Cap,,0,0,0,,O nome {\c&H00FF7B3D\fscx112\fscy112}dela{\c&H00141414\fscx100\fscy100} é
+Dialogue: 6,0:00:06.76,0:00:07.12,Cap,,0,0,0,,O nome dela {\c&H00FF7B3D\fscx112\fscy112}é{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:07.12,0:00:08.52,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}ecnoglutida.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:08.52,0:00:08.58,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}É{\c&H00141414\fscx100\fscy100} um peptídeo feito
+Dialogue: 6,0:00:08.58,0:00:08.66,Cap,,0,0,0,,É {\c&H00FF7B3D\fscx112\fscy112}um{\c&H00141414\fscx100\fscy100} peptídeo feito
+Dialogue: 6,0:00:08.66,0:00:09.32,Cap,,0,0,0,,É um {\c&H00FF7B3D\fscx112\fscy112}peptídeo{\c&H00141414\fscx100\fscy100} feito
+Dialogue: 6,0:00:09.32,0:00:09.50,Cap,,0,0,0,,É um peptídeo {\c&H00FF7B3D\fscx112\fscy112}feito{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:09.50,0:00:09.68,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100} laboratório,
+Dialogue: 6,0:00:09.68,0:00:10.58,Cap,,0,0,0,,em {\c&H00FF7B3D\fscx112\fscy112}laboratório,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:10.58,0:00:11.00,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}parecido{\c&H00141414\fscx100\fscy100} com o GLP-1,
+Dialogue: 6,0:00:11.00,0:00:11.26,Cap,,0,0,0,,parecido {\c&H00FF7B3D\fscx112\fscy112}com{\c&H00141414\fscx100\fscy100} o GLP-1,
+Dialogue: 6,0:00:11.26,0:00:11.40,Cap,,0,0,0,,parecido com {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} GLP-1,
+Dialogue: 6,0:00:11.40,0:00:12.52,Cap,,0,0,0,,parecido com o {\c&H00FF7B3D\fscx112\fscy112}GLP-1,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:12.52,0:00:12.64,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} mesmo hormônio do
+Dialogue: 6,0:00:12.64,0:00:12.88,Cap,,0,0,0,,o {\c&H00FF7B3D\fscx112\fscy112}mesmo{\c&H00141414\fscx100\fscy100} hormônio do
+Dialogue: 6,0:00:12.88,0:00:13.44,Cap,,0,0,0,,o mesmo {\c&H00FF7B3D\fscx112\fscy112}hormônio{\c&H00141414\fscx100\fscy100} do
+Dialogue: 6,0:00:13.44,0:00:13.56,Cap,,0,0,0,,o mesmo hormônio {\c&H00FF7B3D\fscx112\fscy112}do{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:13.56,0:00:14.14,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}intestino{\c&H00141414\fscx100\fscy100} que deu origem
+Dialogue: 6,0:00:14.14,0:00:14.42,Cap,,0,0,0,,intestino {\c&H00FF7B3D\fscx112\fscy112}que{\c&H00141414\fscx100\fscy100} deu origem
+Dialogue: 6,0:00:14.42,0:00:14.56,Cap,,0,0,0,,intestino que {\c&H00FF7B3D\fscx112\fscy112}deu{\c&H00141414\fscx100\fscy100} origem
+Dialogue: 6,0:00:14.56,0:00:14.98,Cap,,0,0,0,,intestino que deu {\c&H00FF7B3D\fscx112\fscy112}origem{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:14.98,0:00:15.16,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}ao{\c&H00141414\fscx100\fscy100} Ozempic.
+Dialogue: 6,0:00:15.16,0:00:15.86,Cap,,0,0,0,,ao {\c&H00FF7B3D\fscx112\fscy112}Ozempic.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:15.86,0:00:15.94,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}O{\c&H00141414\fscx100\fscy100} GLP-1 é um
+Dialogue: 6,0:00:15.94,0:00:16.72,Cap,,0,0,0,,O {\c&H00FF7B3D\fscx112\fscy112}GLP-1{\c&H00141414\fscx100\fscy100} é um
+Dialogue: 6,0:00:16.72,0:00:16.94,Cap,,0,0,0,,O GLP-1 {\c&H00FF7B3D\fscx112\fscy112}é{\c&H00141414\fscx100\fscy100} um
+Dialogue: 6,0:00:16.94,0:00:17.02,Cap,,0,0,0,,O GLP-1 é {\c&H00FF7B3D\fscx112\fscy112}um{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:17.02,0:00:17.54,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}recado{\c&H00141414\fscx100\fscy100} que o intestino
+Dialogue: 6,0:00:17.54,0:00:17.70,Cap,,0,0,0,,recado {\c&H00FF7B3D\fscx112\fscy112}que{\c&H00141414\fscx100\fscy100} o intestino
+Dialogue: 6,0:00:17.70,0:00:17.78,Cap,,0,0,0,,recado que {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} intestino
+Dialogue: 6,0:00:17.78,0:00:18.20,Cap,,0,0,0,,recado que o {\c&H00FF7B3D\fscx112\fscy112}intestino{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:18.20,0:00:18.56,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}manda{\c&H00141414\fscx100\fscy100} para o cérebro
+Dialogue: 6,0:00:18.56,0:00:18.68,Cap,,0,0,0,,manda {\c&H00FF7B3D\fscx112\fscy112}para{\c&H00141414\fscx100\fscy100} o cérebro
+Dialogue: 6,0:00:18.68,0:00:18.76,Cap,,0,0,0,,manda para {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} cérebro
+Dialogue: 6,0:00:18.76,0:00:19.20,Cap,,0,0,0,,manda para o {\c&H00FF7B3D\fscx112\fscy112}cérebro{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:19.20,0:00:19.66,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}depois{\c&H00141414\fscx100\fscy100} da comida,
+Dialogue: 6,0:00:19.66,0:00:19.84,Cap,,0,0,0,,depois {\c&H00FF7B3D\fscx112\fscy112}da{\c&H00141414\fscx100\fscy100} comida,
+Dialogue: 6,0:00:19.84,0:00:20.46,Cap,,0,0,0,,depois da {\c&H00FF7B3D\fscx112\fscy112}comida,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:20.46,0:00:20.70,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}já{\c&H00141414\fscx100\fscy100} comeu o suficiente.
+Dialogue: 6,0:00:20.70,0:00:21.24,Cap,,0,0,0,,já {\c&H00FF7B3D\fscx112\fscy112}comeu{\c&H00141414\fscx100\fscy100} o suficiente.
+Dialogue: 6,0:00:21.24,0:00:21.30,Cap,,0,0,0,,já comeu {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} suficiente.
+Dialogue: 6,0:00:21.30,0:00:22.32,Cap,,0,0,0,,já comeu o {\c&H00FF7B3D\fscx112\fscy112}suficiente.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:22.32,0:00:22.44,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}A{\c&H00141414\fscx100\fscy100} ecnoglutida imita esse
+Dialogue: 6,0:00:22.44,0:00:23.30,Cap,,0,0,0,,A {\c&H00FF7B3D\fscx112\fscy112}ecnoglutida{\c&H00141414\fscx100\fscy100} imita esse
+Dialogue: 6,0:00:23.30,0:00:23.86,Cap,,0,0,0,,A ecnoglutida {\c&H00FF7B3D\fscx112\fscy112}imita{\c&H00141414\fscx100\fscy100} esse
+Dialogue: 6,0:00:23.86,0:00:24.10,Cap,,0,0,0,,A ecnoglutida imita {\c&H00FF7B3D\fscx112\fscy112}esse{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:24.10,0:00:24.76,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}recado.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:24.80,0:00:25.14,Cap,,0,0,0,,A {\c&H00FF7B3D\fscx112\fscy112}diferença{\c&H00141414\fscx100\fscy100} é que
+Dialogue: 6,0:00:25.14,0:00:25.66,Cap,,0,0,0,,A diferença {\c&H00FF7B3D\fscx112\fscy112}é{\c&H00141414\fscx100\fscy100} que
+Dialogue: 6,0:00:25.66,0:00:25.78,Cap,,0,0,0,,A diferença é {\c&H00FF7B3D\fscx112\fscy112}que{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:25.78,0:00:26.12,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}dentro{\c&H00141414\fscx100\fscy100} da célula existe
+Dialogue: 6,0:00:26.12,0:00:26.34,Cap,,0,0,0,,dentro {\c&H00FF7B3D\fscx112\fscy112}da{\c&H00141414\fscx100\fscy100} célula existe
+Dialogue: 6,0:00:26.34,0:00:26.88,Cap,,0,0,0,,dentro da {\c&H00FF7B3D\fscx112\fscy112}célula{\c&H00141414\fscx100\fscy100} existe
+Dialogue: 6,0:00:26.88,0:00:27.22,Cap,,0,0,0,,dentro da célula {\c&H00FF7B3D\fscx112\fscy112}existe{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:27.22,0:00:27.74,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}mais{\c&H00141414\fscx100\fscy100} de um botão
+Dialogue: 6,0:00:27.74,0:00:27.90,Cap,,0,0,0,,mais {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} um botão
+Dialogue: 6,0:00:27.90,0:00:27.98,Cap,,0,0,0,,mais de {\c&H00FF7B3D\fscx112\fscy112}um{\c&H00141414\fscx100\fscy100} botão
+Dialogue: 6,0:00:27.98,0:00:28.42,Cap,,0,0,0,,mais de um {\c&H00FF7B3D\fscx112\fscy112}botão{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:28.42,0:00:28.68,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}e{\c&H00141414\fscx100\fscy100} ela foi desenhada
+Dialogue: 6,0:00:28.68,0:00:28.78,Cap,,0,0,0,,e {\c&H00FF7B3D\fscx112\fscy112}ela{\c&H00141414\fscx100\fscy100} foi desenhada
+Dialogue: 6,0:00:28.78,0:00:28.96,Cap,,0,0,0,,e ela {\c&H00FF7B3D\fscx112\fscy112}foi{\c&H00141414\fscx100\fscy100} desenhada
+Dialogue: 6,0:00:28.96,0:00:29.54,Cap,,0,0,0,,e ela foi {\c&H00FF7B3D\fscx112\fscy112}desenhada{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:29.54,0:00:29.74,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}para{\c&H00141414\fscx100\fscy100} apertar principalmente um
+Dialogue: 6,0:00:29.74,0:00:30.18,Cap,,0,0,0,,para {\c&H00FF7B3D\fscx112\fscy112}apertar{\c&H00141414\fscx100\fscy100} principalmente um
+Dialogue: 6,0:00:30.18,0:00:30.98,Cap,,0,0,0,,para apertar {\c&H00FF7B3D\fscx112\fscy112}principalmente{\c&H00141414\fscx100\fscy100} um
+Dialogue: 6,0:00:30.98,0:00:31.56,Cap,,0,0,0,,para apertar principalmente {\c&H00FF7B3D\fscx112\fscy112}um{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:31.56,0:00:32.22,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}deles.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:32.22,0:00:32.32,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}E{\c&H00141414\fscx100\fscy100} ela não nasceu
+Dialogue: 6,0:00:32.32,0:00:32.48,Cap,,0,0,0,,E {\c&H00FF7B3D\fscx112\fscy112}ela{\c&H00141414\fscx100\fscy100} não nasceu
+Dialogue: 6,0:00:32.48,0:00:32.76,Cap,,0,0,0,,E ela {\c&H00FF7B3D\fscx112\fscy112}não{\c&H00141414\fscx100\fscy100} nasceu
+Dialogue: 6,0:00:32.76,0:00:33.14,Cap,,0,0,0,,E ela não {\c&H00FF7B3D\fscx112\fscy112}nasceu{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:33.14,0:00:33.30,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}nos{\c&H00141414\fscx100\fscy100} Estados Unidos nem
+Dialogue: 6,0:00:33.30,0:00:33.62,Cap,,0,0,0,,nos {\c&H00FF7B3D\fscx112\fscy112}Estados{\c&H00141414\fscx100\fscy100} Unidos nem
+Dialogue: 6,0:00:33.62,0:00:34.08,Cap,,0,0,0,,nos Estados {\c&H00FF7B3D\fscx112\fscy112}Unidos{\c&H00141414\fscx100\fscy100} nem
+Dialogue: 6,0:00:34.08,0:00:34.50,Cap,,0,0,0,,nos Estados Unidos {\c&H00FF7B3D\fscx112\fscy112}nem{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:34.50,0:00:34.64,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}na{\c&H00141414\fscx100\fscy100} Europa.
+Dialogue: 6,0:00:34.64,0:00:35.30,Cap,,0,0,0,,na {\c&H00FF7B3D\fscx112\fscy112}Europa.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:35.30,0:00:35.58,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Nasceu{\c&H00141414\fscx100\fscy100} em Hangzhou,
+Dialogue: 6,0:00:35.58,0:00:35.74,Cap,,0,0,0,,Nasceu {\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100} Hangzhou,
+Dialogue: 6,0:00:35.74,0:00:36.50,Cap,,0,0,0,,Nasceu em {\c&H00FF7B3D\fscx112\fscy112}Hangzhou,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:36.50,0:00:36.62,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}na{\c&H00141414\fscx100\fscy100} China,
+Dialogue: 6,0:00:36.62,0:00:37.28,Cap,,0,0,0,,na {\c&H00FF7B3D\fscx112\fscy112}China,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:37.28,0:00:37.42,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}numa{\c&H00141414\fscx100\fscy100} empresa chamada Sciwind.
+Dialogue: 6,0:00:37.42,0:00:37.78,Cap,,0,0,0,,numa {\c&H00FF7B3D\fscx112\fscy112}empresa{\c&H00141414\fscx100\fscy100} chamada Sciwind.
+Dialogue: 6,0:00:37.78,0:00:38.30,Cap,,0,0,0,,numa empresa {\c&H00FF7B3D\fscx112\fscy112}chamada{\c&H00141414\fscx100\fscy100} Sciwind.
+Dialogue: 6,0:00:38.30,0:00:39.20,Cap,,0,0,0,,numa empresa chamada {\c&H00FF7B3D\fscx112\fscy112}Sciwind.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:39.20,0:00:39.32,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}No{\c&H00141414\fscx100\fscy100} estudo de fase
+Dialogue: 6,0:00:39.32,0:00:39.62,Cap,,0,0,0,,No {\c&H00FF7B3D\fscx112\fscy112}estudo{\c&H00141414\fscx100\fscy100} de fase
+Dialogue: 6,0:00:39.62,0:00:39.80,Cap,,0,0,0,,No estudo {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} fase
+Dialogue: 6,0:00:39.80,0:00:40.00,Cap,,0,0,0,,No estudo de {\c&H00FF7B3D\fscx112\fscy112}fase{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:40.00,0:00:40.70,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}3,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:40.70,0:00:41.02,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}chamado{\c&H00141414\fscx100\fscy100} SLIMMER,
+Dialogue: 6,0:00:41.02,0:00:41.84,Cap,,0,0,0,,chamado {\c&H00FF7B3D\fscx112\fscy112}SLIMMER,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:41.84,0:00:41.92,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} grupo tratado perdeu
+Dialogue: 6,0:00:41.92,0:00:42.12,Cap,,0,0,0,,o {\c&H00FF7B3D\fscx112\fscy112}grupo{\c&H00141414\fscx100\fscy100} tratado perdeu
+Dialogue: 6,0:00:42.12,0:00:42.72,Cap,,0,0,0,,o grupo {\c&H00FF7B3D\fscx112\fscy112}tratado{\c&H00141414\fscx100\fscy100} perdeu
+Dialogue: 6,0:00:42.72,0:00:43.14,Cap,,0,0,0,,o grupo tratado {\c&H00FF7B3D\fscx112\fscy112}perdeu{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:43.14,0:00:43.24,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100} média 15,4% do
+Dialogue: 6,0:00:43.24,0:00:43.52,Cap,,0,0,0,,em {\c&H00FF7B3D\fscx112\fscy112}média{\c&H00141414\fscx100\fscy100} 15,4% do
+Dialogue: 6,0:00:43.52,0:00:45.32,Cap,,0,0,0,,em média {\c&H00FF7B3D\fscx112\fscy112}15,4%{\c&H00141414\fscx100\fscy100} do
+Dialogue: 6,0:00:45.32,0:00:45.60,Cap,,0,0,0,,em média 15,4% {\c&H00FF7B3D\fscx112\fscy112}do{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:45.60,0:00:45.92,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}peso{\c&H00141414\fscx100\fscy100} em 48 semanas
+Dialogue: 6,0:00:45.92,0:00:46.20,Cap,,0,0,0,,peso {\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100} 48 semanas
+Dialogue: 6,0:00:46.20,0:00:46.78,Cap,,0,0,0,,peso em {\c&H00FF7B3D\fscx112\fscy112}48{\c&H00141414\fscx100\fscy100} semanas
+Dialogue: 6,0:00:46.78,0:00:47.28,Cap,,0,0,0,,peso em 48 {\c&H00FF7B3D\fscx112\fscy112}semanas{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:47.28,0:00:47.82,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}e{\c&H00141414\fscx100\fscy100} o peso ainda
+Dialogue: 6,0:00:47.82,0:00:47.94,Cap,,0,0,0,,e {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} peso ainda
+Dialogue: 6,0:00:47.94,0:00:48.18,Cap,,0,0,0,,e o {\c&H00FF7B3D\fscx112\fscy112}peso{\c&H00141414\fscx100\fscy100} ainda
+Dialogue: 6,0:00:48.18,0:00:48.46,Cap,,0,0,0,,e o peso {\c&H00FF7B3D\fscx112\fscy112}ainda{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:48.46,0:00:48.94,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}estava{\c&H00141414\fscx100\fscy100} caindo quando o
+Dialogue: 6,0:00:48.94,0:00:49.38,Cap,,0,0,0,,estava {\c&H00FF7B3D\fscx112\fscy112}caindo{\c&H00141414\fscx100\fscy100} quando o
+Dialogue: 6,0:00:49.38,0:00:49.60,Cap,,0,0,0,,estava caindo {\c&H00FF7B3D\fscx112\fscy112}quando{\c&H00141414\fscx100\fscy100} o
+Dialogue: 6,0:00:49.60,0:00:49.72,Cap,,0,0,0,,estava caindo quando {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:49.72,0:00:49.98,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}estudo{\c&H00141414\fscx100\fscy100} terminou.
+Dialogue: 6,0:00:49.98,0:00:50.68,Cap,,0,0,0,,estudo {\c&H00FF7B3D\fscx112\fscy112}terminou.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:50.68,0:00:50.82,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Na{\c&H00141414\fscx100\fscy100} China,
+Dialogue: 6,0:00:50.82,0:00:51.62,Cap,,0,0,0,,Na {\c&H00FF7B3D\fscx112\fscy112}China,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:51.64,0:00:52.00,Cap,,0,0,0,,a {\c&H00FF7B3D\fscx112\fscy112}agência{\c&H00141414\fscx100\fscy100} de remédios
+Dialogue: 6,0:00:52.00,0:00:52.16,Cap,,0,0,0,,a agência {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} remédios
+Dialogue: 6,0:00:52.16,0:00:52.60,Cap,,0,0,0,,a agência de {\c&H00FF7B3D\fscx112\fscy112}remédios{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:52.60,0:00:52.78,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} lá,
+Dialogue: 6,0:00:52.78,0:00:53.26,Cap,,0,0,0,,de {\c&H00FF7B3D\fscx112\fscy112}lá,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:53.26,0:00:53.36,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}a{\c&H00141414\fscx100\fscy100} NMPA,
+Dialogue: 6,0:00:53.36,0:00:54.48,Cap,,0,0,0,,a {\c&H00FF7B3D\fscx112\fscy112}NMPA,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:54.48,0:00:54.92,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}aprovou{\c&H00141414\fscx100\fscy100} a ecnoglutida em
+Dialogue: 6,0:00:54.92,0:00:55.06,Cap,,0,0,0,,aprovou {\c&H00FF7B3D\fscx112\fscy112}a{\c&H00141414\fscx100\fscy100} ecnoglutida em
+Dialogue: 6,0:00:55.06,0:00:55.90,Cap,,0,0,0,,aprovou a {\c&H00FF7B3D\fscx112\fscy112}ecnoglutida{\c&H00141414\fscx100\fscy100} em
+Dialogue: 6,0:00:55.90,0:00:56.10,Cap,,0,0,0,,aprovou a ecnoglutida {\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:56.10,0:00:56.60,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}janeiro{\c&H00141414\fscx100\fscy100} de 2026 para
+Dialogue: 6,0:00:56.60,0:00:56.74,Cap,,0,0,0,,janeiro {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} 2026 para
+Dialogue: 6,0:00:56.74,0:00:57.58,Cap,,0,0,0,,janeiro de {\c&H00FF7B3D\fscx112\fscy112}2026{\c&H00141414\fscx100\fscy100} para
+Dialogue: 6,0:00:57.58,0:00:57.98,Cap,,0,0,0,,janeiro de 2026 {\c&H00FF7B3D\fscx112\fscy112}para{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:57.98,0:00:58.42,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}diabetes{\c&H00141414\fscx100\fscy100} tipo 2 e
+Dialogue: 6,0:00:58.42,0:00:58.74,Cap,,0,0,0,,diabetes {\c&H00FF7B3D\fscx112\fscy112}tipo{\c&H00141414\fscx100\fscy100} 2 e
+Dialogue: 6,0:00:58.74,0:00:59.08,Cap,,0,0,0,,diabetes tipo {\c&H00FF7B3D\fscx112\fscy112}2{\c&H00141414\fscx100\fscy100} e
+Dialogue: 6,0:00:59.08,0:00:59.52,Cap,,0,0,0,,diabetes tipo 2 {\c&H00FF7B3D\fscx112\fscy112}e{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:00:59.52,0:00:59.68,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100} março de 2026
+Dialogue: 6,0:00:59.68,0:01:00.10,Cap,,0,0,0,,em {\c&H00FF7B3D\fscx112\fscy112}março{\c&H00141414\fscx100\fscy100} de 2026
+Dialogue: 6,0:01:00.10,0:01:00.24,Cap,,0,0,0,,em março {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} 2026
+Dialogue: 6,0:01:00.24,0:01:01.04,Cap,,0,0,0,,em março de {\c&H00FF7B3D\fscx112\fscy112}2026{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:01.04,0:01:01.44,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}para{\c&H00141414\fscx100\fscy100} o controle do
+Dialogue: 6,0:01:01.44,0:01:01.54,Cap,,0,0,0,,para {\c&H00FF7B3D\fscx112\fscy112}o{\c&H00141414\fscx100\fscy100} controle do
+Dialogue: 6,0:01:01.54,0:01:01.90,Cap,,0,0,0,,para o {\c&H00FF7B3D\fscx112\fscy112}controle{\c&H00141414\fscx100\fscy100} do
+Dialogue: 6,0:01:01.90,0:01:02.10,Cap,,0,0,0,,para o controle {\c&H00FF7B3D\fscx112\fscy112}do{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:02.10,0:01:02.56,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}peso.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:02.56,0:01:02.66,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Nos{\c&H00141414\fscx100\fscy100} Estados Unidos,
+Dialogue: 6,0:01:02.66,0:01:02.94,Cap,,0,0,0,,Nos {\c&H00FF7B3D\fscx112\fscy112}Estados{\c&H00141414\fscx100\fscy100} Unidos,
+Dialogue: 6,0:01:02.94,0:01:03.76,Cap,,0,0,0,,Nos Estados {\c&H00FF7B3D\fscx112\fscy112}Unidos,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:03.78,0:01:04.10,Cap,,0,0,0,,a {\c&H00FF7B3D\fscx112\fscy112}FDA{\c&H00141414\fscx100\fscy100} ainda não
+Dialogue: 6,0:01:04.10,0:01:04.68,Cap,,0,0,0,,a FDA {\c&H00FF7B3D\fscx112\fscy112}ainda{\c&H00141414\fscx100\fscy100} não
+Dialogue: 6,0:01:04.68,0:01:05.04,Cap,,0,0,0,,a FDA ainda {\c&H00FF7B3D\fscx112\fscy112}não{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:05.04,0:01:05.78,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}aprovou.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:05.78,0:01:05.88,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}No{\c&H00141414\fscx100\fscy100} Brasil,
+Dialogue: 6,0:01:05.88,0:01:06.56,Cap,,0,0,0,,No {\c&H00FF7B3D\fscx112\fscy112}Brasil,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:06.56,0:01:06.62,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}a{\c&H00141414\fscx100\fscy100} Anvisa também não.
+Dialogue: 6,0:01:06.62,0:01:07.06,Cap,,0,0,0,,a {\c&H00FF7B3D\fscx112\fscy112}Anvisa{\c&H00141414\fscx100\fscy100} também não.
+Dialogue: 6,0:01:07.06,0:01:07.36,Cap,,0,0,0,,a Anvisa {\c&H00FF7B3D\fscx112\fscy112}também{\c&H00141414\fscx100\fscy100} não.
+Dialogue: 6,0:01:07.36,0:01:07.88,Cap,,0,0,0,,a Anvisa também {\c&H00FF7B3D\fscx112\fscy112}não.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:07.88,0:01:07.98,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Os{\c&H00141414\fscx100\fscy100} estudos foram feitos
+Dialogue: 6,0:01:07.98,0:01:08.42,Cap,,0,0,0,,Os {\c&H00FF7B3D\fscx112\fscy112}estudos{\c&H00141414\fscx100\fscy100} foram feitos
+Dialogue: 6,0:01:08.42,0:01:08.64,Cap,,0,0,0,,Os estudos {\c&H00FF7B3D\fscx112\fscy112}foram{\c&H00141414\fscx100\fscy100} feitos
+Dialogue: 6,0:01:08.64,0:01:09.02,Cap,,0,0,0,,Os estudos foram {\c&H00FF7B3D\fscx112\fscy112}feitos{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:09.02,0:01:09.60,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}principalmente{\c&H00141414\fscx100\fscy100} com adultos chineses.
+Dialogue: 6,0:01:09.60,0:01:10.18,Cap,,0,0,0,,principalmente {\c&H00FF7B3D\fscx112\fscy112}com{\c&H00141414\fscx100\fscy100} adultos chineses.
+Dialogue: 6,0:01:10.18,0:01:10.64,Cap,,0,0,0,,principalmente com {\c&H00FF7B3D\fscx112\fscy112}adultos{\c&H00141414\fscx100\fscy100} chineses.
+Dialogue: 6,0:01:10.64,0:01:11.62,Cap,,0,0,0,,principalmente com adultos {\c&H00FF7B3D\fscx112\fscy112}chineses.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:11.62,0:01:11.80,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Ainda{\c&H00141414\fscx100\fscy100} falta ver se
+Dialogue: 6,0:01:11.80,0:01:12.08,Cap,,0,0,0,,Ainda {\c&H00FF7B3D\fscx112\fscy112}falta{\c&H00141414\fscx100\fscy100} ver se
+Dialogue: 6,0:01:12.08,0:01:12.44,Cap,,0,0,0,,Ainda falta {\c&H00FF7B3D\fscx112\fscy112}ver{\c&H00141414\fscx100\fscy100} se
+Dialogue: 6,0:01:12.44,0:01:12.60,Cap,,0,0,0,,Ainda falta ver {\c&H00FF7B3D\fscx112\fscy112}se{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:12.60,0:01:12.74,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}os{\c&H00141414\fscx100\fscy100} números se repetem
+Dialogue: 6,0:01:12.74,0:01:13.00,Cap,,0,0,0,,os {\c&H00FF7B3D\fscx112\fscy112}números{\c&H00141414\fscx100\fscy100} se repetem
+Dialogue: 6,0:01:13.00,0:01:13.20,Cap,,0,0,0,,os números {\c&H00FF7B3D\fscx112\fscy112}se{\c&H00141414\fscx100\fscy100} repetem
+Dialogue: 6,0:01:13.20,0:01:13.74,Cap,,0,0,0,,os números se {\c&H00FF7B3D\fscx112\fscy112}repetem{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:13.74,0:01:13.90,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}em{\c&H00141414\fscx100\fscy100} outras populações.
+Dialogue: 6,0:01:13.90,0:01:14.12,Cap,,0,0,0,,em {\c&H00FF7B3D\fscx112\fscy112}outras{\c&H00141414\fscx100\fscy100} populações.
+Dialogue: 6,0:01:14.12,0:01:15.06,Cap,,0,0,0,,em outras {\c&H00FF7B3D\fscx112\fscy112}populações.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:15.06,0:01:15.12,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}O{\c&H00141414\fscx100\fscy100} detalhe que chama
+Dialogue: 6,0:01:15.12,0:01:15.52,Cap,,0,0,0,,O {\c&H00FF7B3D\fscx112\fscy112}detalhe{\c&H00141414\fscx100\fscy100} que chama
+Dialogue: 6,0:01:15.52,0:01:15.66,Cap,,0,0,0,,O detalhe {\c&H00FF7B3D\fscx112\fscy112}que{\c&H00141414\fscx100\fscy100} chama
+Dialogue: 6,0:01:15.66,0:01:15.94,Cap,,0,0,0,,O detalhe que {\c&H00FF7B3D\fscx112\fscy112}chama{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:15.94,0:01:16.70,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}atenção.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:16.70,0:01:16.80,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}A{\c&H00141414\fscx100\fscy100} China aprovou esse
+Dialogue: 6,0:01:16.80,0:01:17.16,Cap,,0,0,0,,A {\c&H00FF7B3D\fscx112\fscy112}China{\c&H00141414\fscx100\fscy100} aprovou esse
+Dialogue: 6,0:01:17.16,0:01:17.76,Cap,,0,0,0,,A China {\c&H00FF7B3D\fscx112\fscy112}aprovou{\c&H00141414\fscx100\fscy100} esse
+Dialogue: 6,0:01:17.76,0:01:17.94,Cap,,0,0,0,,A China aprovou {\c&H00FF7B3D\fscx112\fscy112}esse{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:17.94,0:01:18.66,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}peptídeo{\c&H00141414\fscx100\fscy100} antes de qualquer
+Dialogue: 6,0:01:18.66,0:01:19.10,Cap,,0,0,0,,peptídeo {\c&H00FF7B3D\fscx112\fscy112}antes{\c&H00141414\fscx100\fscy100} de qualquer
+Dialogue: 6,0:01:19.10,0:01:19.32,Cap,,0,0,0,,peptídeo antes {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} qualquer
+Dialogue: 6,0:01:19.32,0:01:19.76,Cap,,0,0,0,,peptídeo antes de {\c&H00FF7B3D\fscx112\fscy112}qualquer{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:19.76,0:01:20.28,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}agência{\c&H00141414\fscx100\fscy100} ocidental.
+Dialogue: 6,0:01:20.28,0:01:21.16,Cap,,0,0,0,,agência {\c&H00FF7B3D\fscx112\fscy112}ocidental.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:21.16,0:01:21.68,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Conteúdo{\c&H00141414\fscx100\fscy100} educativo.
+Dialogue: 6,0:01:21.68,0:01:22.66,Cap,,0,0,0,,Conteúdo {\c&H00FF7B3D\fscx112\fscy112}educativo.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:22.66,0:01:22.84,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Não{\c&H00141414\fscx100\fscy100} é recomendação médica,
+Dialogue: 6,0:01:22.84,0:01:22.96,Cap,,0,0,0,,Não {\c&H00FF7B3D\fscx112\fscy112}é{\c&H00141414\fscx100\fscy100} recomendação médica,
+Dialogue: 6,0:01:22.96,0:01:23.58,Cap,,0,0,0,,Não é {\c&H00FF7B3D\fscx112\fscy112}recomendação{\c&H00141414\fscx100\fscy100} médica,
+Dialogue: 6,0:01:23.58,0:01:24.28,Cap,,0,0,0,,Não é recomendação {\c&H00FF7B3D\fscx112\fscy112}médica,{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:24.28,0:01:24.44,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}nem{\c&H00141414\fscx100\fscy100} sugestão de uso.
+Dialogue: 6,0:01:24.44,0:01:25.00,Cap,,0,0,0,,nem {\c&H00FF7B3D\fscx112\fscy112}sugestão{\c&H00141414\fscx100\fscy100} de uso.
+Dialogue: 6,0:01:25.00,0:01:25.16,Cap,,0,0,0,,nem sugestão {\c&H00FF7B3D\fscx112\fscy112}de{\c&H00141414\fscx100\fscy100} uso.
+Dialogue: 6,0:01:25.16,0:01:25.42,Cap,,0,0,0,,nem sugestão de {\c&H00FF7B3D\fscx112\fscy112}uso.{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:25.42,0:01:25.66,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Qual{\c&H00141414\fscx100\fscy100} peptídeo eu explico
+Dialogue: 6,0:01:25.66,0:01:26.28,Cap,,0,0,0,,Qual {\c&H00FF7B3D\fscx112\fscy112}peptídeo{\c&H00141414\fscx100\fscy100} eu explico
+Dialogue: 6,0:01:26.32,0:01:26.68,Cap,,0,0,0,,Qual peptídeo eu {\c&H00FF7B3D\fscx112\fscy112}explico{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:26.68,0:01:26.78,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}no{\c&H00141414\fscx100\fscy100} próximo?
+Dialogue: 6,0:01:26.78,0:01:27.42,Cap,,0,0,0,,no {\c&H00FF7B3D\fscx112\fscy112}próximo?{\c&H00141414\fscx100\fscy100}
+Dialogue: 6,0:01:27.42,0:01:27.72,Cap,,0,0,0,,{\c&H00FF7B3D\fscx112\fscy112}Comenta{\c&H00141414\fscx100\fscy100} aqui.
+Dialogue: 6,0:01:27.72,0:01:28.00,Cap,,0,0,0,,Comenta {\c&H00FF7B3D\fscx112\fscy112}aqui.{\c&H00141414\fscx100\fscy100}

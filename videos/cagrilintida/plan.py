@@ -43,3 +43,10 @@ CUES = [(0.1,"hit"),(3.0,"whoosh"),(5.4,"hit"),(7.4,"whoosh2"),(14.2,"whoosh"),(
  (25.9,"whoosh2"),(28.0,"pop"),(33.6,"whoosh"),(41.8,"whoosh2"),(49.1,"ding"),(51.0,"hit"),
  (54.2,"pop"),(57.3,"swell"),(59.7,"hit"),(67.0,"whoosh"),(71.8,"pop"),(75.0,"swell"),
  (79.5,"ding"),(85.0,"whoosh2"),(89.4,"pop")]
+
+MERGES = [
+ (["Cagri","Lintida,"],"cagrilintida,"),(["Cagri","Lintida"],"cagrilintida"),
+ (["Cagri","Sema."],"CagriSema."),(["Cagri","Sema,"],"CagriSema,"),(["Cagri","Sema"],"CagriSema"),
+ (["Sema","Glutida,"],"semaglutida,"),(["Sema","Glutida"],"semaglutida"),
+ (["23","%"],"23%"),(["25",",5","%"],"25,5%"),
+]

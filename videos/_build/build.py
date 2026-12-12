@@ -86,6 +86,15 @@ def ass():
     # legendas palavra a palavra
     import re
     REP=getattr(P,'REP',{})
+    MERGES=getattr(P,'MERGES',[])
+    # junta tokens que o whisper separou (ex.: 'Cagri'+'Lintida' -> 'cagrilintida')
+    for seq,rep in MERGES:
+        i=0
+        while i<=len(W)-len(seq):
+            if all(W[i+k]['w']==seq[k] for k in range(len(seq))):
+                W[i]={'w':rep,'s':W[i]['s'],'e':W[i+len(seq)-1]['e']}
+                del W[i+1:i+len(seq)]
+            i+=1
     for w in W:
         w['w']=REP.get(w['w'],w['w'])
     groups=[];cur=[]
