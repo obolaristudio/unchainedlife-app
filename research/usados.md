@@ -1,0 +1,14 @@
+# Virais e fontes já usados como referência (não repetir)
+
+| Data | Viral / fonte | Link | Métricas | Por que viralizou | Usado em |
+|---|---|---|---|---|---|
+| 2026-12-12 | @peterattiamd — "BPC-157: great marketing, not great science" (11/08/2026, 129 s) | https://www.instagram.com/reel/Db6JdXPh3vn/ | 492.411 views · 7.323 likes · 693 comentários · eng. 1,63% | Afirmação contrária logo no 1º segundo ("não foi escolhido por resultado em humanos") + padrão reconhecível: ciência boa estreita a incerteza, ciência ruim amplia as promessas. Talking head seco, legenda palavra a palavra, zero música. | Estrutura "promessa × evidência" dos 2 Reels |
+| 2026-12-12 | @biolayne — "When you stop a GLP-1 you gain the weight back!" (03/12/2026, 32 s) | https://www.instagram.com/reel/Dgfvd4tNXtO/ | 358.214 views · 6.823 likes · 217 comentários · eng. 1,97% | Gancho sarcástico em texto na tela + analogias curtas ("para de treinar, perde músculo") cortadas no ritmo da música. Sem narração: tudo em overlay. | Ritmo de corte e frases curtas |
+| 2026-12-12 | @biolayne + @gab.easley — "amino acid supplement builds muscle 4x better than whey" (31/10/2026, 168 s) | https://www.instagram.com/reel/DfKkVsWNSNf/ | 259.005 views · 4.751 likes · 225 comentários · eng. 1,92% | Mito × fato com pergunta concreta ("o que a empresa precisaria mostrar?") e navalha de Hitchens. Tema peptídeo-adjacente (aminoácidos/"protein peptide"). | Bloco "o que o estudo mostrou de fato" |
+
+Observação (12/12/2026): nos últimos 30 dias não havia, na biblioteca do gpt_social, Reel de peptídeo com métricas verificáveis acima destes. Os dois primeiros são os mais vistos sobre peptídeos; o terceiro é peptídeo-adjacente e entrou por falta de um terceiro viral de peptídeo no período. Nenhuma fala, imagem ou áudio deles foi reaproveitado — só a estrutura.
+
+## Fontes checadas nesta rotina
+- Novo Nordisk, comunicado ao mercado (Form 6-K, 23/02/2026): REDEFINE 4 — CagriSema 23,0% x tirzepatida 25,5% (efficacy estimand); "did not meet the primary endpoint of showing non-inferiority"; submissão à FDA em dez/2025, decisão esperada para o fim de 2026; cagrilintida descrita como análogo de amilina de ação prolongada em combinação de dose fixa com semaglutida 2,4 mg. https://www.sec.gov/Archives/edgar/data/353278/000117184326000996/f6k_022326.htm
+- Sciwind Biosciences (comunicado): NMPA aprovou ecnoglutida para diabetes tipo 2 em 30/01/2026 e para controle crônico do peso em 06/03/2026; fase 3 SLIMMER: −15,4% do peso em 48 semanas. https://www.prnewswire.com/news-releases/sciwind-biosciences-announces-ecnoglutide-injection-approved-by-chinas-national-medical-products-administration-nmpa-for-chronic-weight-management-302706442.html
+- Drugs (Springer), "Ecnoglutide: First Approvals" (2026): confirma as aprovações chinesas. https://link.springer.com/article/10.1007/s40265-026-02350-w

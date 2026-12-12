@@ -1,7 +1,6 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
-- Cagrilintida (pedida nos comentários em 01/12; resposta pública já prometeu o vídeo)
 - GHK-Cu
 - BPC-157
 - Retatrutida
@@ -17,6 +16,8 @@
 ## Já explicados
 | Data | Peptídeo | Link do post |
 |---|---|---|
+| 2026-12-12 | Cagrilintida (CagriSema) | na fila `media/fila.json` — publica 12:10 ET |
+| 2026-12-12 | Ecnoglutida | na fila `media/fila.json` — publica 20:10 ET |
 | 2026-12-12 | Teduglutida | https://www.instagram.com/reel/Dg1ID01BEHg/ |
 | 2026-10-31 | Semaglutida | https://www.instagram.com/reel/DfKephWjcyv/ |
 | 2026-11-17 | Elamipretida (SS-31) | https://www.instagram.com/reel/Df2sDqJmfIG/ |
@@ -58,3 +59,5 @@
 | Semax | não aprovado (manipulação liberada pela política interina do HHS, out/2026) | sem registro | registrado como medicamento | — | a confirmar no registro russo (GRLS) |
 | Selank | não aprovado | sem registro | registrado como medicamento | — | a confirmar no GRLS |
 | Timosina alfa-1 | não aprovado | a confirmar | — | aprovada em dezenas de países (ex.: China, Itália) | a confirmar |
+| Cagrilintida (em CagriSema) | não aprovado; pedido entregue à FDA em dez/2025, decisão esperada para o fim de 2026 | sem registro | — | sem aprovação em nenhum país até 12/12/2026 | Novo Nordisk, Form 6-K de 23/02/2026 |
+| Ecnoglutida | não aprovado | sem registro | — | **China (NMPA): aprovada em 30/01/2026 (diabetes tipo 2) e 06/03/2026 (controle do peso)** | comunicado Sciwind Biosciences; Drugs, "Ecnoglutide: First Approvals" (2026) |
