@@ -1,6 +1,7 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Regeneração dentária / "peptídeo que faz nascer dente novo" (pedido nos comentários em 12/12 no Reel da teduglutida; resposta pública prometeu estudar o tema antes de afirmar — checar fatos com fonte antes de gravar)
 - Cagrilintida (pedida nos comentários em 01/12; resposta pública já prometeu o vídeo)
 - GHK-Cu
 - BPC-157
