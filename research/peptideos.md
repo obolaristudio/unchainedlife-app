@@ -1,7 +1,6 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
-- Cagrilintida (pedida nos comentários em 01/12; resposta pública já prometeu o vídeo)
 - GHK-Cu
 - BPC-157
 - Retatrutida
@@ -17,6 +16,7 @@
 ## Já explicados
 | Data | Peptídeo | Link do post |
 |---|---|---|
+| 2026-12-12 | Cagrilintida (CagriSema) | https://www.instagram.com/reel/Dg22TBlhN0m/ |
 | 2026-12-12 | Teduglutida | https://www.instagram.com/reel/Dg1ID01BEHg/ |
 | 2026-10-31 | Semaglutida | https://www.instagram.com/reel/DfKephWjcyv/ |
 | 2026-11-17 | Elamipretida (SS-31) | https://www.instagram.com/reel/Df2sDqJmfIG/ |
