@@ -1,6 +1,7 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Peptídeos de regeneração dentária (pedido nos comentários em 12/12, Reel da teduglutida; resposta pública já prometeu estudar o tema. Checar fonte antes: a pesquisa é inicial e com moléculas diferentes das da série)
 - Cagrilintida (pedida nos comentários em 01/12; resposta pública já prometeu o vídeo)
 - GHK-Cu
 - BPC-157
