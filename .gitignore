@@ -1,3 +1,14 @@
 __pycache__/
 graphify-out/cache/
 graphify-out/cost.json
+
+# intermediários de produção de vídeo (não versionar)
+videos/*/stock/
+videos/*/work/
+videos/*/hf/
+videos/*/in/voz_raw.mp3
+videos/*/in/*.16k.wav
+videos/music/
+videos/_stock/
+videos/*.log
+videos/*/in/voz.wav
