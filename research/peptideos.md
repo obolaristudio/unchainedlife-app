@@ -1,6 +1,8 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- CJC-1295 (pedido 13/12: "peptídeo para ganhar massa muscular")
+- Ipamorelina (pedido 13/12: "peptídeo para ganhar massa muscular")
 - GHK-Cu
 - BPC-157
 - Retatrutida
@@ -9,8 +11,6 @@
 - Sermorelina
 - AOD-9604
 - TB-500 (timosina beta-4)
-- CJC-1295
-- Ipamorelina
 - Insulina (o primeiro peptídeo usado como remédio)
 
 ## Já explicados
