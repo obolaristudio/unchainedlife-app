@@ -1075,5 +1075,23 @@
     "publicado_em": "2026-12-13T03:37:42Z",
     "fuso": "America/New_York",
     "obs": "Postado manualmente a pedido do Maxwell (fora do pico, 2 h após ecnoglutida)."
+  },
+  {
+    "id": "2026-12-13-adipotida",
+    "video_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@cb6cadff8216ccd1d828cfd206a758b6157f3664/reel_2026-12-13_adipotida.mp4",
+    "cover_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@cb6cadff8216ccd1d828cfd206a758b6157f3664/capa_2026-12-13_adipotida.jpg",
+    "caption": "Em 2011, dez macacos obesos perderam 10% do peso em 28 dias. E o remédio nunca chegou a uma farmácia.\n\nO adipotide não é um peptídeo que o corpo fabrica: ele foi desenhado em laboratório, com duas partes coladas. Uma é um endereço — reconhece uma proteína chamada proibitina, que fica na parede dos vasinhos de sangue que irrigam a gordura branca. A outra é um recado, que faz aquela parede se desmontar. Sem a \"rega\", a célula de gordura some.\n\nQuem criou isso não estava procurando emagrecimento: era um grupo do centro de câncer MD Anderson, no Texas, que caçava endereços de vasos para cortar a comida de tumores. A gordura foi o segundo endereço que eles acharam.\n\nO que o estudo mostrou (Science Translational Medicine, 2011): em macacos obesos, a gordura branca diminuiu de verdade — medido por ressonância e por raio-X de corpo inteiro — e a resistência à insulina melhorou junto. Nos rins apareceu uma alteração, que voltou ao normal depois de parar.\n\nA parte estranha: o primeiro teste em gente abriu em 2012, no mesmo centro. Parou com quatro pessoas, e nenhum resultado foi publicado até hoje.\n\nStatus: 🇺🇸 FDA: nunca aprovou. 🇧🇷 Anvisa: sem registro.\n\nFontes: Barnhart KF et al. Sci Transl Med. 2011;3(108):108ra112 (PMID 22072637) · ClinicalTrials.gov NCT01262664.\n\n⚠️ Conteúdo educativo: não é recomendação médica nem sugestão de uso. Converse com o seu médico.\n\nQual peptídeo você quer que eu explique no próximo? Comenta aqui 👇\n\n#peptideos #educacaoemsaude #ciencia #saudebaseadaemevidencias #cienciadasaude #longevidade",
+    "peptideo": "Adipotide (prohibitin-TP01)",
+    "publicar_apos": "2026-12-13 12:10",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-12-13-enfuvirtida",
+    "video_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@cb6cadff8216ccd1d828cfd206a758b6157f3664/reel_2026-12-13_enfuvirtida.mp4",
+    "cover_url": "https://cdn.jsdelivr.net/gh/obolaristudio/unchainedlife-app@cb6cadff8216ccd1d828cfd206a758b6157f3664/capa_2026-12-13_enfuvirtida.jpg",
+    "caption": "Nos anos 90, uns pesquisadores copiaram um pedacinho do vírus da aids. E usaram essa cópia contra o próprio vírus.\n\nA enfuvirtida é um colar de 36 aminoácidos, na mesma ordem de um trecho do vírus. Para entrar na célula, o vírus não arromba nada: ele se encosta na porta e fecha um \"zíper\", e é esse zíper que puxa o vírus para dentro. A enfuvirtida é a cópia de um lado do zíper — ela entra no lugar do dente que ia fechar, o zíper trava, e o vírus fica do lado de fora.\n\nA história começou na Universidade Duke, nos Estados Unidos, com dois pesquisadores que estudavam essa parte do vírus. Eles abriram uma empresa e, depois, a Roche entrou para terminar o desenvolvimento.\n\nEm 13 de março de 2003 a FDA aprovou, com revisão prioritária, para quem já havia tentado outros remédios. Era a primeira de uma classe nova: os inibidores de fusão. No Brasil, chegou em 2005, pelo SUS, para casos de vírus multirresistente.\n\nA parte que quase ninguém sabe: em 2025 o remédio saiu de linha nos dois países. Não saiu porque falhou — saiu porque só funciona injetado, todo dia, e os que vieram depois são comprimidos. Quando o Ministério da Saúde publicou a nota, cerca de 80 pessoas no Brasil ainda usavam. Vinte e dois anos de um peptídeo que fez o que prometeu.\n\nStatus: 🇺🇸 FDA: aprovado em 2003 (Fuzeon, NDA 021481), hoje descontinuado. 🇧🇷 Anvisa/SUS: disponível desde 2005, descontinuado pela Nota Técnica nº 46/2025 do Ministério da Saúde.\n\nFontes: FDA, Drugs@FDA (NDA 021481) · Ministério da Saúde, Nota Técnica nº 46/2025-CGHA/DATHI/SVSA/MS.\n\n⚠️ Conteúdo educativo: não é recomendação médica nem sugestão de uso. Converse com o seu médico.\n\nQual peptídeo você quer que eu explique no próximo? Comenta aqui 👇\n\n#peptideos #educacaoemsaude #ciencia #saudebaseadaemevidencias #cienciadasaude #historiadamedicina",
+    "peptideo": "Enfuvirtida (T-20 / Fuzeon)",
+    "publicar_apos": "2026-12-13 20:10",
+    "status": "pendente"
   }
 ]
