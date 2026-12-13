@@ -2,6 +2,7 @@
 
 | Data | Comentário id | @ | Post | Resultado |
 |---|---|---|---|---|
+| 2026-12-13 | 18137993656757367 | (sem @ na API) | Reel DglREnsKoEp (tesamorelina) | DM enviada (message_id aWdfZAG1f...; IGSID 1171693421980966) + resposta pública "Te mandei agora no direct, dá uma olhada aí 📘" |
 | 2026-12-12 | 18135842380796595 | (sem @ na API) | Reel DglREnsKoEp (tesamorelina) | Registro retroativo (12/12 13:40 UTC): a resposta pública "o guia já está aí na sua DM" foi postada às 11:33 UTC pela execução anterior, que não registrou aqui. DM considerada enviada; nada reenviado para não duplicar |
 | 2026-12-06 | 18135565666763710 | (sem @ na API) | Reel DglREnsKoEp (tesamorelina) | Registro retroativo (06/12): DM enviada e resposta pública já estavam feitas; nada reenviado |
 | 2026-11-08 | 17983925021912249 | (sem @ na API) | Reel células zumbi (18101795384427318) | DM enviada + resposta pública |
