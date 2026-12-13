@@ -1,9 +1,9 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Retatrutida (repedida nos comentarios em 13/12 por seguidor no Reel da ecnoglutida; ja tem video de 05/12 - reaproveitar em outro formato/horario de pico)
 - GHK-Cu
 - BPC-157
-- Retatrutida
 - Tirzepatida (Mounjaro/Zepbound)
 - Tesamorelina
 - Sermorelina
