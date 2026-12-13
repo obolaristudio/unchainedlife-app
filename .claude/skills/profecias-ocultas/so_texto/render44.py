@@ -509,24 +509,27 @@ def wrap_words(words, font, maxw):
     return lines
 
 def draw_email(fr, k, t, top=500, dim=1.0, reveal_all=False):
+    # 3 camadas (cartao, marca-texto, texto): desenhar com alfa por cima do cartao abria "buracos" pretos no fade
     x0, x1 = 70, 1010; fb = F(SB, 51); fh_ = F(SB, 34); fl = F(XB, 34)
     lines = wrap_words(EM_BODY, fb, 860)
     hgt = 100 + 3 * 54 + 30 + len(lines) * 70 + 90
     tl = t - SC[k]['t0']; a = 1.0 if reveal_all else ease_out(tl / 0.3)
-    ov = Image.new('RGBA', fr.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    card = Image.new('RGBA', fr.size, (0, 0, 0, 0)); d = ImageDraw.Draw(card)
+    hl = Image.new('RGBA', fr.size, (0, 0, 0, 0)); dh = ImageDraw.Draw(hl)
+    tx = Image.new('RGBA', fr.size, (0, 0, 0, 0)); dt = ImageDraw.Draw(tx)
     yy = top + 30 * (1 - a)
     d.rounded_rectangle([x0, yy, x1, yy + hgt], 30, fill=(246, 246, 244, int(250 * a * dim)))
     d.rounded_rectangle([x0, yy, x1, yy + 74], 30, fill=(214, 24, 24, int(255 * a * dim)))
     d.rectangle([x0, yy + 44, x1, yy + 74], fill=(214, 24, 24, int(255 * a * dim)))
-    d.text((x0 + 36, yy + 38), 'ARQUIVOS DO EPSTEIN  •  E-MAIL', font=F(MONO, 28), fill=(255, 255, 255, int(255 * a * dim)), anchor='lm')
+    d.line([(x0 + 40, yy + 120 + 3 * 54), (x1 - 40, yy + 120 + 3 * 54)], fill=(200, 200, 204, int(255 * a * dim)), width=2)
+    dt.text((x0 + 36, yy + 38), 'ARQUIVOS DO EPSTEIN  •  E-MAIL', font=F(MONO, 28), fill=(255, 255, 255, int(255 * a * dim)), anchor='lm')
     y = yy + 120
     for lab, val, wi in EM_HDR:
         u = 1.0 if reveal_all else ease_out((t - ws(wi) + 0.05) / 0.2)
         if u > 0:
-            d.text((x0 + 40, y), lab, font=fl, fill=(120, 120, 126, int(255 * u * dim)), anchor='lm')
-            d.text((x0 + 150, y), val, font=fh_, fill=(30, 30, 34, int(255 * u * dim)), anchor='lm')
+            dt.text((x0 + 40, y), lab, font=fl, fill=(120, 120, 126, int(255 * u * dim)), anchor='lm')
+            dt.text((x0 + 150, y), val, font=fh_, fill=(30, 30, 34, int(255 * u * dim)), anchor='lm')
         y += 54
-    d.line([(x0 + 40, y), (x1 - 40, y)], fill=(200, 200, 204, int(255 * a * dim)), width=2)
     y += 52; sp = fb.getlength(' ')
     for ln in lines:
         x = x0 + 40
@@ -536,13 +539,13 @@ def draw_email(fr, k, t, top=500, dim=1.0, reveal_all=False):
             if u > 0:
                 col = (205, 20, 20) if red else (24, 24, 28)
                 if red:
-                    d.rectangle([x - 4, y - 33, x + fb.getlength(txt) + 4, y + 35], fill=(255, 214, 214, int(255 * u * dim)))
-                d.text((x, y), txt, font=fb, fill=col + (int(255 * u * dim),), anchor='lm')
+                    dh.rectangle([x - 4, y - 33, x + fb.getlength(txt) + 4, y + 35], fill=(255, 214, 214, int(255 * u * dim)))
+                dt.text((x, y), txt, font=fb, fill=col + (int(255 * u * dim),), anchor='lm')
             x += fb.getlength(txt) + sp
         y += 70
-    d.text((x0 + 40, yy + hgt - 40), 'Tradução livre do trecho • Dep. de Justiça dos EUA, jan/2026', font=F(SB, 24),
-           fill=(120, 120, 126, int(255 * a * dim)), anchor='lm')
-    fr.alpha_composite(ov)
+    dt.text((x0 + 40, yy + hgt - 40), 'Tradução livre do trecho • Dep. de Justiça dos EUA, jan/2026', font=F(SB, 24),
+            fill=(120, 120, 126, int(255 * a * dim)), anchor='lm')
+    fr.alpha_composite(card); fr.alpha_composite(hl); fr.alpha_composite(tx)
     return yy + hgt
 
 def draw_reply(fr, k, t, top):
@@ -550,19 +553,20 @@ def draw_reply(fr, k, t, top):
     fb = F(XB, 58); x0, x1 = 110, 970
     lines = wrap_words(EM_REPLY, fb, 780)
     hgt = 110 + len(lines) * 74 + 30
-    ov = Image.new('RGBA', fr.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    card = Image.new('RGBA', fr.size, (0, 0, 0, 0)); d = ImageDraw.Draw(card)
+    tx = Image.new('RGBA', fr.size, (0, 0, 0, 0)); dt = ImageDraw.Draw(tx)
     yy = top + 40 * (1 - a)
     d.rounded_rectangle([x0, yy, x1, yy + hgt], 30, fill=(14, 14, 16, int(240 * a)), outline=(214, 24, 24, int(255 * a)), width=4)
-    d.text((x0 + 36, yy + 52), 'RESPOSTA DO EPSTEIN (RESUMO):', font=F(MONO, 28), fill=(255, 90, 90, int(255 * a)), anchor='lm')
+    dt.text((x0 + 36, yy + 52), 'RESPOSTA DO EPSTEIN (RESUMO):', font=F(MONO, 28), fill=(255, 90, 90, int(255 * a)), anchor='lm')
     y = yy + 120; sp = fb.getlength(' ')
     for ln in lines:
         x = x0 + 36
         for w, wi in ln:
             u = ease_out((t - ws(wi) + 0.04) / 0.15)
-            if u > 0: d.text((x, y + 8 * (1 - u)), w, font=fb, fill=(255, 255, 255, int(255 * u)), anchor='lm')
+            if u > 0: dt.text((x, y + 8 * (1 - u)), w, font=fb, fill=(255, 255, 255, int(255 * u)), anchor='lm')
             x += fb.getlength(w) + sp
         y += 74
-    fr.alpha_composite(ov)
+    fr.alpha_composite(card); fr.alpha_composite(tx)
 
 # ================= versiculos =================
 V1 = [('“Nada', 182), ('há', 183), ('*encoberto*', 184), ('que', 186), ('não', 187), ('haja', 188), ('de', 189), ('ser', 190),
@@ -693,7 +697,7 @@ def frame(t):
     if kind == 'hook': draw_hook(fr, k, t)
     if kind == 'email':
         if sc.get('reply'):
-            bottom = draw_email(fr, k, t, top=440, dim=0.55, reveal_all=True)
+            bottom = draw_email(fr, k, t, top=470, dim=0.55, reveal_all=True)
             draw_reply(fr, k, t, bottom + 26)
         else:
             draw_email(fr, k, t, top=600)

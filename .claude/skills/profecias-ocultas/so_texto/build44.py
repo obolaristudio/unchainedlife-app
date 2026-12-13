@@ -99,6 +99,14 @@ def mix():
               'loudnorm=I=-14:TP=-2:LRA=11[a]')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[a]',
                     '-ar', '48000', '-t', f'{END:.2f}', 'mix.wav'], check=True)
+    # 2a passada: loudnorm de uma passada ficou em -15,5 LUFS; mede e corrige para -14 com limite de pico
+    js = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', 'mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json',
+                         '-f', 'null', '-'], capture_output=True, text=True).stderr
+    m = json.loads(js[js.rindex('{'):js.rindex('}') + 1])
+    ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
+          f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', 'mix.wav', '-af', ln, '-ar', '48000', 'mix2.wav'], check=True)
+    os.replace('mix2.wav', 'mix.wav')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', 'base.mp4', '-i', 'mix.wav', '-map', '0:v', '-map', '1:a',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', 'final_siga.mp4'], check=True)
     print('ok', END)

@@ -1,17 +1,17 @@
 # Graph Report - unchainedlife-app  (2026-12-13)
 
 ## Corpus Check
-- 314 files · ~448,736 words
+- 314 files · ~448,859 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: .woff2 6, (none) 3, .css 1)
 
 ## Summary
-- 3542 nodes · 6494 edges · 233 communities (207 shown, 26 thin omitted)
+- 3542 nodes · 6495 edges · 233 communities (207 shown, 26 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 151 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6a2ee5c3`
+- Built from commit: `d5ce957a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1112,13 +1112,13 @@ Nodes (3): Animated and painted films, The recipe for a generated shot, What is 
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `text()` connect `text` to `Lyria BGM Generation`, `listen.py`, `Transcript Guide`?**
-  _High betweenness centrality (0.094) - this node is a cross-community bridge._
+  _High betweenness centrality (0.095) - this node is a cross-community bridge._
 - **What connects `@types/react`, `@types/react-dom`, `autoprefixer` to the rest of the system?**
   _7 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Plugin CLI Entrypoint` be split into smaller, more focused modules?**
   _Cohesion score 0.06586538461538462 - nodes in this community are weakly interconnected._
 - **Why does `check()` connect `check` to `Ambience Bed Generation`, `Captions`, `sheet.py`, `HyperFrames CLI`, `shutil`, `Skill installation and freshness`, `t`, `cloud — HeyGen-hosted rendering (zero-infra)`, `Composition format`, `plugin-installation.md`, `Compare and batch rendering`, `Path-traced 3D`, `Review`, `Films from a source: measured facts`?**
-  _High betweenness centrality (0.076) - this node is a cross-community bridge._
+  _High betweenness centrality (0.079) - this node is a cross-community bridge._
 - **Should `Sound Family Matching` be split into smaller, more focused modules?**
   _Cohesion score 0.04774083546462063 - nodes in this community are weakly interconnected._
 - **Should `real-sfx/scripts/mix.py` be split into smaller, more focused modules?**
