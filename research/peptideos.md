@@ -1,6 +1,7 @@
 # Série "um peptídeo por vídeo"
 
 ## Fila (prioridade de cima para baixo; a rotina reordena pelo que estiver em alta)
+- Peptídeos na regeneração de dentes (pedido de @ do Reel da teduglutida, comentário 17970254108981834, 12/12/2026 — a resposta pública prometeu o tema; pesquisa em fase inicial, checar fontes antes de gravar)
 - GHK-Cu
 - BPC-157
 - Retatrutida
