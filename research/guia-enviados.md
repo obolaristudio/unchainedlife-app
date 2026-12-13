@@ -2,6 +2,7 @@
 
 | Data | Comentário id | @ | Post | Resultado |
 |---|---|---|---|---|
+| 2026-12-13 | 18137993656757367 | @nextnutrition_ | Reel DglREnsKoEp (18129740173915488) | Registro retroativo (13/12 19:30 UTC): a resposta pública "Te mandei agora no direct" foi postada às 15:29 UTC pela execução anterior, que não registrou aqui. DM considerada enviada; nada reenviado para não duplicar |
 | 2026-12-13 | 18109376348368296 | @wesley1999bencao | Reel Dg0PCdWhzFL (18657579961048045) | DM enviada (message_id OK) + resposta pública "Guia enviado aí no seu direct" |
 | 2026-12-12 | 18135842380796595 | (sem @ na API) | Reel DglREnsKoEp (tesamorelina) | Registro retroativo (12/12 13:40 UTC): a resposta pública "o guia já está aí na sua DM" foi postada às 11:33 UTC pela execução anterior, que não registrou aqui. DM considerada enviada; nada reenviado para não duplicar |
 | 2026-12-06 | 18135565666763710 | (sem @ na API) | Reel DglREnsKoEp (tesamorelina) | Registro retroativo (06/12): DM enviada e resposta pública já estavam feitas; nada reenviado |
