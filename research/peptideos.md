@@ -16,6 +16,8 @@
 ## Já explicados
 | Data | Peptídeo | Link do post |
 |---|---|---|
+| 2026-12-13 | Adipotide (prohibitin-TP01) | https://www.instagram.com/reel/Dg5aoBKTPBd/ |
+| 2026-12-13 | CBL-514 | https://www.instagram.com/reel/Dg37b8jAfMy/ |
 | 2026-12-12 | Cagrilintida (CagriSema) | https://www.instagram.com/reel/Dg22TBlhN0m/ |
 | 2026-12-12 | Teduglutida | https://www.instagram.com/reel/Dg1ID01BEHg/ |
 | 2026-10-31 | Semaglutida | https://www.instagram.com/reel/DfKephWjcyv/ |
