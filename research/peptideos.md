@@ -16,6 +16,10 @@
 ## Já explicados
 | Data | Peptídeo | Link do post |
 |---|---|---|
+| 2026-12-14 | Enfuvirtida (T-20 / Fuzeon) | https://www.instagram.com/reel/Dg6RwnGhBLm/ |
+| 2026-12-13 | Adipotide | https://www.instagram.com/reel/Dg5aoBKTPBd/ |
+| 2026-12-13 | CBL-514 (molécula pequena, não peptídeo) | https://www.instagram.com/reel/Dg37b8jAfMy/ |
+| 2026-12-13 | Ecnoglutida | https://www.instagram.com/reel/Dg3s5GIodmv/ |
 | 2026-12-12 | Cagrilintida (CagriSema) | https://www.instagram.com/reel/Dg22TBlhN0m/ |
 | 2026-12-12 | Teduglutida | https://www.instagram.com/reel/Dg1ID01BEHg/ |
 | 2026-10-31 | Semaglutida | https://www.instagram.com/reel/DfKephWjcyv/ |
